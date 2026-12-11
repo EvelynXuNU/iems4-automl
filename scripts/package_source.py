@@ -1,4 +1,4 @@
-"""Curate reproducible numeric evidence and assemble a local, unpublished ZIP.
+"""Curate reproducible numeric evidence and assemble a shareable local ZIP.
 
 No raw images, course PDF, credentials, environment, weights, or test label arrays.
 """
@@ -50,7 +50,7 @@ def main():
     with zipfile.ZipFile(output,'w',compression=zipfile.ZIP_DEFLATED) as archive:
         for p in sorted(files): archive.write(p,Path('iems4-automl')/p.relative_to(ROOT))
         archive.writestr('iems4-automl/SHA256SUMS.json',json.dumps(hashes,indent=2)+'\n')
-    print(f'Prepared {output}; {len(files)} files; no external publication')
+    print(f'Prepared local source/evidence ZIP: {output}; {len(files)} files')
 
 
 if __name__=='__main__':main()

@@ -1,7 +1,14 @@
 {
-  "username": "EvelynXuNU",
+  "anonymous_api_http_status": 200,
+  "anonymous_page_http_status": 200,
+  "authorization": "User explicitly authorized public source/evidence publication at EvelynXuNU/iems4-automl on 2026-12-12. Canvas submission remains unauthorized.",
   "name": "iems4-automl",
+  "public_report_url": "https://github.com/EvelynXuNU/iems4-automl/blob/main/reports/assignment4_report.pdf",
+  "publication_authorized": true,
+  "status": "Published; public visibility and unauthenticated API access verified.",
   "url": "https://github.com/EvelynXuNU/iems4-automl",
-  "verified_public": false,
-  "status": "Name accepted by the user. Local package only; publication awaits authorization."
+  "username": "EvelynXuNU",
+  "verification_date": "2026-12-12",
+  "verification_method": "Anonymous GitHub REST API returned HTTP 200 and private=false; GitHub connector confirmed visibility=public.",
+  "verified_public": true
 }

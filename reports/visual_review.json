@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "789ea267a7ce91c162ad085270173e6ee2e531a3a9905c295c07069c7ab056b9",
+  "pdf_sha256": "c9a81df75051a4448930e6a0c4f82a0fd01780a1929b9cc37e731e244ea0263b",
   "inspected_pages": [
     1,
     2,
@@ -27,5 +27,17 @@
     9
   ],
   "page10_latest_render_visually_inspected": true,
-  "report_status": "Review copy; public source publication still pending"
+  "report_status": "Final report; verified public source link included",
+  "changed_page1_visually_inspected": true,
+  "unchanged_pages_rechecked_by_pixel_identity": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ]
 }

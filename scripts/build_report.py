@@ -67,7 +67,7 @@ def main():
     repository=read('reports/repository.json') if repo_status.exists() else {
         'username':'EvelynXuNU','name':'iems4-automl',
         'url':'https://github.com/EvelynXuNU/iems4-automl','verified_public':False}
-    repo_line=(f'Public repository: <link href="{repository["url"]}">{repository["url"]}</link>.'
+    repo_line=(f'Repository: <b>{repository["name"]}</b>. Public source: <link href="{repository["url"]}">{repository["url"]}</link>.'
         if repository['verified_public'] else
         f'Prepared repository name: {repository["name"]}. Intended URL: {repository["url"]}. '
         '<b>Review copy: publication and verification of public access are pending.</b>')

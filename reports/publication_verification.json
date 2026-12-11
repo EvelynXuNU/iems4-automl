@@ -1,0 +1,14 @@
+{
+  "anonymous_api_http_status": 200,
+  "anonymous_page_http_status": 200,
+  "authorization": "Explicit user request to publish source/evidence and update report",
+  "canvas_submission": "Not performed; not authorized",
+  "excluded": "Raw course images, test label arrays, weights, environment, credentials, original course PDF",
+  "initial_published_source_commit": "af4bba0a07f3faecc6d05f761ba9fa8bba2ece2b",
+  "private": false,
+  "report_path": "reports/assignment4_report.pdf",
+  "report_sha256": "c9a81df75051a4448930e6a0c4f82a0fd01780a1929b9cc37e731e244ea0263b",
+  "repository": "https://github.com/EvelynXuNU/iems4-automl",
+  "verification_date": "2026-12-12",
+  "visibility": "public"
+}

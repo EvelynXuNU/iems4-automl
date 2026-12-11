@@ -31,7 +31,7 @@
     "no_prohibited_shortcut_found": "No GA library, substitute dataset, test-derived preprocessing, capped main fitness, or historical-best GA selection found in inspected code/artifacts",
     "optimizer": "MLPClassifier.partial_fit with solver=sgd, fixed learning rate and momentum",
     "post_freeze_test_diagnostic": "Reporting-only exact train/test image overlap, predeclared before first held-out access; no model decision changes.",
-    "publishing": "Not authorized; prepare local source package and review report only",
+    "publishing": "Explicitly authorized by the user on 2026-12-12; public source and evidence repository verified. Canvas submission remains unauthorized.",
     "selection_policy": "Search seed 1 predeclared in configs/study.json; other seeds for stability",
     "split": "Verified 7,613 / 1,904, disjoint and covering all 9,517 examples",
     "validation": "Mechanics, exact synthetic and real-ML references, negative controls, duration and split interventions, repeated searches"

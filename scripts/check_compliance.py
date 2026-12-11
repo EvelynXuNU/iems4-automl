@@ -43,7 +43,7 @@ def main():
         ('GA/BO hyperparameter comparison and pros/cons','complete',[8,9]),
         ('Three additional months of experiments','complete',[10]),
         ('GitHub username and accepted repository name','complete',[1]),
-        ('Verified public source repository link','complete' if repository['verified_public'] else 'pending authorization',[1]),
+        ('Verified public source repository link','complete' if repository['verified_public'] else 'pending publication/verification',[1]),
         ('At most 10 Letter pages, 12-point type, one-inch margins, rendered QA','complete',list(range(1,11))),
     ]
     save_json('reports/compliance.json',{
@@ -67,8 +67,8 @@ def main():
         'report':{'path':'output/pdf/assignment4_report.pdf','sha256':pdf_hash,'pages':10,'visual_qa_passed':True},
         'source_package':'output/iems4-automl-source.zip',
         'repository':repository,'canvas_submission':'Not performed; not authorized',
-        'remaining_action':'Authorize public repository publication, verify public access, then update the review-copy notice in the PDF.' if not repository['verified_public'] else None,
-        'approval_basis':'AGENTS.md: Publishing and submission are not authorized.'})
+        'remaining_action':'Finish authorized publication, verify public access, and update the report.' if not repository['verified_public'] else None,
+        'approval_basis':repository.get('authorization','Public publication requires explicit user authorization; Canvas submission is separate.')})
     print('Final compliance audit written; public-link requirement remains pending' if not repository['verified_public'] else 'Final compliance audit written')
 
 
