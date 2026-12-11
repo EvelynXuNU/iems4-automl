@@ -1,0 +1,27 @@
+{
+  "all_exact": true,
+  "checks": [
+    {
+      "epochs_replayed_exactly": 429,
+      "name": "ga_selected"
+    },
+    {
+      "epochs_replayed_exactly": 117,
+      "name": "bo_selected"
+    },
+    {
+      "epochs_replayed_exactly": 104,
+      "name": "Candidate(batch_size=16, activation='relu')"
+    },
+    {
+      "epochs_replayed_exactly": 228,
+      "name": "Candidate(batch_size=128, activation='tanh')"
+    },
+    {
+      "epochs_replayed_exactly": 1757,
+      "name": "Candidate(batch_size=1024, activation='sigmoid')"
+    }
+  ],
+  "purpose": "Independent fresh longer-training runs reproduce cached objective histories up to stopping; validates deterministic reuse on real models.",
+  "test_accessed": false
+}

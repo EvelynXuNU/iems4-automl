@@ -18,7 +18,10 @@ def copytree(source,destination):
 
 def main():
     copytree('runs/evidence/validation','evidence/validation')
-    copytree('runs/evidence_momentum/validation/ml','evidence/validation/ml')
+    if (ROOT/'runs/evidence_momentum/validation/ml').exists():
+        copytree('runs/evidence_momentum/validation/ml','evidence/validation/ml')
+    else:
+        assert (ROOT/'evidence/validation/ml/summary.json').exists(), 'Run the ML validation suite first'
     copytree('runs/audit','evidence/audit')
     keys=set()
     for p in (ROOT/'runs/main').glob('*_seed*/result.json'):

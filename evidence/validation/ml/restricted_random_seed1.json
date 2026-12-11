@@ -1,0 +1,72 @@
+{
+  "budget": 6,
+  "complete": true,
+  "method": "random",
+  "seconds": 6.300000001147055e-05,
+  "seed": 1,
+  "settings": {
+    "high": 18,
+    "low": 16
+  },
+  "trials": [
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 17
+      },
+      "elapsed_seconds": 3.566700002011203e-05,
+      "evaluation": 1,
+      "fitness": 0.9652121983892965
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 16
+      },
+      "elapsed_seconds": 4.175000000827822e-05,
+      "evaluation": 2,
+      "fitness": 0.9637459692961045
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 18
+      },
+      "elapsed_seconds": 4.679200000623496e-05,
+      "evaluation": 3,
+      "fitness": 0.9671954120260098
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 16
+      },
+      "elapsed_seconds": 5.1374999998188287e-05,
+      "evaluation": 4,
+      "fitness": 0.9640424483951395
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 18
+      },
+      "elapsed_seconds": 5.587500001524859e-05,
+      "evaluation": 5,
+      "fitness": 0.9635099806564801
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 16
+      },
+      "elapsed_seconds": 6.037500000388718e-05,
+      "evaluation": 6,
+      "fitness": 0.9733286568264731
+    }
+  ],
+  "winner": {
+    "activation": "relu",
+    "batch_size": 16
+  },
+  "winner_fitness": 0.9733286568264731
+}

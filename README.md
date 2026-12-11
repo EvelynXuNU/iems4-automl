@@ -105,6 +105,29 @@ python -m automl.cli validate --suite ml --seeds 1 2 3 --out runs/evidence
 
 Inspect `runs/evidence/validation/ml/summary.json` before launching expensive searches. Experiments checkpoint independently; strict evaluator caches permit rerunning interrupted work. Mechanic failures, material convergence changes, or negative-control surprises require investigation. No automatic pass label is attached to an entire assignment merely because the code runs.
 
+## Additional audit experiments
+
+The complete full-domain study is declared in `configs/study.json`: 30 unique converged objective evaluations for GA, BO, and random search at each of three search seeds. Seed 1 supplies both final choices. The other seeds are stability evidence, not extra chances to choose a favorable final model.
+
+```bash
+python -m scripts.extra_validation operators
+python -m scripts.extra_validation grid
+python scripts/run_study.py
+python -m scripts.extra_validation winners
+python -m scripts.extra_validation replay --ml-evidence runs/evidence/validation/ml
+python -m scripts.extra_validation summary
+```
+
+Run the earlier ML suite first. The historical local ML outputs are under `runs/evidence_momentum/validation/ml`; a fresh reproduction using the documented commands writes `runs/evidence/validation/ml`.
+
+- `operators`: all 120 assignments of fitness to fixed ages verify survival independence; 180 exact-objective runs intervene on mutation, population size, and replacement pressure. It reports both selected and historical regret without changing main-study settings.
+- `grid`: train 21 actual models over B={16,32,64,128,256,512,1024} and all three activations. This is a broad reference landscape, not a full-domain oracle or a substitute final selection.
+- `winners`: retrain the actual seed-1 GA/BO selections for double their stopping durations. It checks the predeclared 0.01 F1-change threshold and exact replay of the cached training-history prefix.
+- `replay`: additionally verifies all three boundary-probe histories against independently trained extended runs, challenging stale caches and nondeterministic reuse on actual ML models.
+- `summary`: checks all nine completed searches, their budgets and convergence, every trial's score against its objective trace, GA population statistics, and membership of its winner in the last generation. It reports all selected primary/duplicate-cleaned scores and search-seed variability.
+
+For the observed run, some already-declared random-search seed-3 objectives were computed in parallel to fill the exact cache. The optional command, run in a second terminal, is `python -m scripts.prefetch_random --seed 3 --start 10 --workers 2`. The random proposal sequence, logical evaluation budget, fixed training seed, and numerical objective are unchanged. No cold-start speed comparison is inferred from these cached or concurrent runs.
+
 ## Freeze decisions and perform final evaluation
 
 Only after reviewing validation evidence and finishing all model/protocol decisions:
@@ -116,9 +139,11 @@ python -m automl.cli final
 
 The frozen manifest binds the prepared data, training protocol, source search results, selected hyperparameters, final seed, and epoch rule. The final rule is to train each fresh model for the same number of full-data epochs as its selected convergence run, now using all training and validation examples. This rule is fixed before test access and does not use test scores for stopping.
 
-The manifest also binds the training implementation checksum and numerical-library versions. Model weights are saved as numeric `.npz` files with their preprocessing and activation metadata; `automl.training.predict_saved_model` reproduces predictions without unpickling an estimator.
+The manifest binds checksums of the CLI, shared configuration, data handling, search, and training implementations, plus numerical-library versions. A changed protocol is rejected before loading data. Model weights are saved as numeric `.npz` files with their preprocessing and activation metadata; `automl.training.predict_saved_model` reproduces predictions without unpickling an estimator.
 
 The final command writes a test-access ledger, retrains both models, saves weights and prediction arrays, reports macro/per-class F1 and confusion matrices, and renders the required training-F1 curves. Rerunning identical final commands reuses existing final results rather than silently generating additional test-based choices. Do not rerun tuning after viewing test results and describe it as an untouched final evaluation.
+
+Only after freezing, the final command also counts exact-image matches between test and combined training data and reports macro-F1 excluding those matches. This reporting-only diagnostic changes neither training nor the primary test metric. `python -m scripts.check_results` independently recomputes both metrics from saved predictions, checks frozen selections and durations, and verifies that saved weights reproduce the final training-curve endpoint. It never loads raw held-out images.
 
 ## Report and submission checklist
 
@@ -132,24 +157,40 @@ With three additional months: broaden search/training seeds and uncertainty esti
 
 The PDF prints December 11, 2026 at 5:00 pm without a timezone. Verify any submission timing or extension separately.
 
-## Verified local implementation status
+## Completed audit and measured results
 
-The implementation has 20 passing regression tests and completed scientific validation under `configs/main.json`. Detailed evidence is in `runs/evidence_momentum/validation/ml/summary.json`; a checked overview is in `runs/implementation_summary.json`. These generated directories are excluded from version control and can be reproduced using the commands above.
+The final local audit completed **21 passing regression tests**, all six ML validation experiments, nine full-domain searches (30 unique converged objective evaluations each), 21 broad-grid models, 180 controlled GA ablations, and 120 fitness/age interventions. All five independent longer-training runs exactly reproduced their cached objective-history prefixes. The selected-model doubled-duration F1 changes were 0.000531 (GA) and 0.000005 (BO), within the predeclared 0.01 threshold. No main GA run needed a diversity restart; no main BO run needed a random duplicate fallback.
 
-- The three doubled-duration audits changed macro-F1 by 0.0000, 0.0032, and 0.0010, preserving the configuration ranking.
-- The balanced 120-example subset reached training macro-F1 1.0000.
-- Permuted-label validation macro-F1 was 0.0942, below the empirical chance 99th percentile of 0.1136.
-- All nine training-seed probe replications converged. Raw seed scores are retained for uncertainty analysis.
-- Writer-disjoint validation was 0.9458 versus pooled validation 0.9603 for B=128/ReLU. The writer split had 7,653 training and 1,864 validation examples, so the difference also includes sample-count effects.
+The final selections use search seed 1, as declared before test access. All searches and validation decisions finished before the decision manifest was frozen. Both final models were trained fresh with seed 101 on all 9,517 supplied training-file digit images, for the predeclared number of complete epochs. Test data was then evaluated once per method. No tuning followed test inspection.
 
-The initial comparison used **one search seed and 12 unique objective evaluations per method**, with the same data, training seed, and convergence protocol:
+| Method | Selected batch | Activation | Validation macro-F1 | Final epochs | Test macro-F1 | Test F1 excluding exact training matches |
+|---|---:|---|---:|---:|---:|---:|
+| GA | 530 | ReLU | 0.96266 | 429 | 0.96733 | 0.96718 |
+| BO | 51 | ReLU | 0.96467 | 117 | 0.96737 | 0.96721 |
 
-| Method | Selected B | Selected activation | Validation macro-F1 |
-|---|---:|---|---:|
-| GA, best in final generation | 531 | ReLU | 0.9632 |
-| Bayesian Optimization | 362 | sigmoid | 0.9626 |
-| Random baseline | 51 | ReLU | 0.9647 |
+The test subset has 1,049 digit examples, including five exact-image matches with combined training data. Both primary and match-excluded scores are disclosed; this diagnostic did not change a training or selection decision. The two primary test scores differ by only 0.000034. Neither one test set nor three search seeds establishes general superiority. A simple measured B=16/ReLU grid point scored higher on validation than either designated search selection; the required GA last-generation rule was preserved.
 
-The GA's historical best was 0.9647; its final-generation winner is correctly reported separately. These small single-search differences do not establish superiority. Larger budgets and repeated full-domain searches remain to be run. Elapsed times include concurrent execution and cache reuse and must not be presented as cold-start speed comparisons.
+The original 12-evaluation comparison remains under `runs/initial_comparison` as preliminary historical evidence. It is not the final study. Likewise, capped smoke and abandoned calibration results are not used as converged main results. Observed elapsed times include concurrent execution, exact cache reuse, and parallel preparation of declared random-search candidates; they are not cold-start benchmarks.
 
-Actual comparison artifacts are under `runs/initial_comparison`, including `comparison.png`, each method's `result.json` and `progress.log`, and the original GA/BO diagnostic plots. The true held-out test set has not been loaded or evaluated. Final selection freezing, combined-data retraining/test evaluation, the report PDF, and public-repository/submission steps remain pending.
+Curated, image-free evidence is retained under `evidence/`: all nine search results and progress logs, their numeric objective traces, scientific validation outputs, frozen decisions, and aggregated final diagnostics. Raw course data, test-label/prediction arrays, environment folders, and model weights are excluded from the shareable source package. Model weights and predictions remain available locally under `runs/final`.
+
+The 10-page review report is `output/pdf/assignment4_report.pdf`. The complete source/evidence package is `output/iems4-automl-source.zip`. `reports/compliance.json`, `reports/final_checks.json`, and `reports/pdf_checks.json` record the audit, independent metric/weight checks, and PDF geometry/type checks. The PDF uses US Letter pages, actual 12-point native text and printed plot labels, and at least one-inch margins; all ten pages were rendered and visually inspected.
+
+The connected GitHub username is **EvelynXuNU** and the user-selected repository name is **iems4-automl**. Public publication and verification of access remain pending authorization, so the PDF explicitly labels the intended URL as pending. Canvas submission has not been performed. Full marks cannot be guaranteed; the public-source-link requirement is still outstanding until publication is authorized and verified.
+
+## Rebuild the report and prepare a source package
+
+After reproducing the documented experiments and frozen final evaluation, use Python with the optional report dependencies:
+
+```bash
+python -m pip install -e '.[report]'
+python -m scripts.check_results
+python -m scripts.report_figures
+python scripts/build_report.py
+python scripts/verify_report.py
+mkdir -p tmp/pdfs
+pdftoppm -png output/pdf/assignment4_report.pdf tmp/pdfs/report
+python scripts/package_source.py
+```
+
+Inspect every latest rendered page for clipping, legibility, and plot labels. Automated PDF checks do not replace that visual review. Plot images are generated at their actual 6.5-inch print width and 12-point size, rather than scaling larger charts down to fit. A fresh reproduction writes ML evidence to `runs/evidence/validation/ml`; report/package tools also accept the historical local `runs/evidence_momentum/validation/ml` location.

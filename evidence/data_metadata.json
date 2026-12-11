@@ -1,0 +1,59 @@
+{
+  "clients_with_digits": 100,
+  "digit_counts": [
+    999,
+    1094,
+    904,
+    1015,
+    897,
+    819,
+    907,
+    997,
+    930,
+    955
+  ],
+  "digit_examples": 9517,
+  "duplicate_audit": {
+    "clean_validation_examples": 1898,
+    "conflicting_label_image_groups": 0,
+    "duplicate_extra_copies": 20,
+    "policy": "Preserve the specified primary split; additionally report validation F1 excluding exact training-image matches.",
+    "unique_images": 9497,
+    "validation_examples_with_exact_training_match": 6
+  },
+  "label_source": "https://github.com/TalwalkarLab/leaf/blob/master/data/femnist/preprocess/data_to_json.py",
+  "labels": "LEAF labels 0..9 only",
+  "prepared_sha256": "d4637db1c512b1f6917508e6788de79e1f5f4c2048dd50ba8ea6d4630a3913c2",
+  "raw_examples": 31825,
+  "schema": 1,
+  "source_sha256": "9afa6ee4eff168daf080e73381fb6392ade8f970daf4392183f4c1f6c7db4aec",
+  "split_policy": "pooled image-level stratified 80/20; writers may overlap",
+  "split_seed": 2026,
+  "test_accessed": false,
+  "train_counts": [
+    799,
+    875,
+    723,
+    812,
+    718,
+    655,
+    726,
+    797,
+    744,
+    764
+  ],
+  "train_examples": 7613,
+  "validation_counts": [
+    200,
+    219,
+    181,
+    203,
+    179,
+    164,
+    181,
+    200,
+    186,
+    191
+  ],
+  "validation_examples": 1904
+}

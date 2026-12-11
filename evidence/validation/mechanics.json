@@ -1,0 +1,46 @@
+{
+  "crossover_children": [
+    {
+      "activation": "sigmoid",
+      "batch_size": 16
+    },
+    {
+      "activation": "relu",
+      "batch_size": 1024
+    }
+  ],
+  "draws": 100000,
+  "expected": [
+    0.1,
+    0.2,
+    0.7
+  ],
+  "expected_removed_ids": [
+    4
+  ],
+  "hypothesis": "Roulette frequencies follow fitness ratios; zero fitness is uniform; oldest dies regardless of fitness.",
+  "interpretation": "Mechanics evidence supports the specified operators; it does not establish ML search quality.",
+  "maximum_probability_error": 0.0008400000000000629,
+  "measured": [
+    0.09926,
+    0.1999,
+    0.70084
+  ],
+  "pass": true,
+  "removed_ids": [
+    4
+  ],
+  "survivor_ids": [
+    0,
+    1,
+    2,
+    3,
+    5
+  ],
+  "zero_fitness_maximum_error": 0.0019366666666666976,
+  "zero_fitness_measured": [
+    0.33293,
+    0.33527,
+    0.3318
+  ]
+}

@@ -1,0 +1,61 @@
+| [39m1        [39m | [39m0.9600492[39m | [39m861      [39m | [39mrelu     [39m |
+BO evaluation 1/30: {'batch_size': 861, 'activation': 'relu'} F1=0.96005
+| [39m2        [39m | [39m0.9560798[39m | [39m279      [39m | [39mtanh     [39m |
+BO evaluation 2/30: {'batch_size': 279, 'activation': 'tanh'} F1=0.95608
+| [35m3        [39m | [35m0.9630805[39m | [35m126      [39m | [35mrelu     [39m |
+BO evaluation 3/30: {'batch_size': 126, 'activation': 'relu'} F1=0.96308
+| [39m4        [39m | [39m0.9599176[39m | [39m317      [39m | [39msigmoid  [39m |
+BO evaluation 4/30: {'batch_size': 317, 'activation': 'sigmoid'} F1=0.95992
+| [39m5        [39m | [39m0.9554642[39m | [39m433      [39m | [39mtanh     [39m |
+BO evaluation 5/30: {'batch_size': 433, 'activation': 'tanh'} F1=0.95546
+| [39m6        [39m | [39m0.9614680[39m | [39m837      [39m | [39msigmoid  [39m |
+BO evaluation 6/30: {'batch_size': 837, 'activation': 'sigmoid'} F1=0.96147
+| [39m7        [39m | [39m0.9610900[39m | [39m847      [39m | [39mrelu     [39m |
+BO evaluation 7/30: {'batch_size': 847, 'activation': 'relu'} F1=0.96109
+| [39m8        [39m | [39m0.9630327[39m | [39m75       [39m | [39msigmoid  [39m |
+BO evaluation 8/30: {'batch_size': 75, 'activation': 'sigmoid'} F1=0.96303
+| [39m9        [39m | [39m0.9594529[39m | [39m991      [39m | [39mrelu     [39m |
+BO evaluation 9/30: {'batch_size': 991, 'activation': 'relu'} F1=0.95945
+| [39m10       [39m | [39m0.9620677[39m | [39m125      [39m | [39mrelu     [39m |
+BO evaluation 10/30: {'batch_size': 125, 'activation': 'relu'} F1=0.96207
+| [39m11       [39m | [39m0.9619739[39m | [39m130      [39m | [39msigmoid  [39m |
+BO evaluation 11/30: {'batch_size': 130, 'activation': 'sigmoid'} F1=0.96197
+| [39m12       [39m | [39m0.9619296[39m | [39m896      [39m | [39msigmoid  [39m |
+BO evaluation 12/30: {'batch_size': 896, 'activation': 'sigmoid'} F1=0.96193
+| [39m13       [39m | [39m0.9581188[39m | [39m72       [39m | [39mtanh     [39m |
+BO evaluation 13/30: {'batch_size': 72, 'activation': 'tanh'} F1=0.95812
+| [39m14       [39m | [39m0.9625141[39m | [39m587      [39m | [39msigmoid  [39m |
+BO evaluation 14/30: {'batch_size': 587, 'activation': 'sigmoid'} F1=0.96251
+| [39m15       [39m | [39m0.9598321[39m | [39m127      [39m | [39mrelu     [39m |
+BO evaluation 15/30: {'batch_size': 127, 'activation': 'relu'} F1=0.95983
+| [39m16       [39m | [39m0.9555783[39m | [39m286      [39m | [39mtanh     [39m |
+BO evaluation 16/30: {'batch_size': 286, 'activation': 'tanh'} F1=0.95558
+| [39m17       [39m | [39m0.9625211[39m | [39m396      [39m | [39mrelu     [39m |
+BO evaluation 17/30: {'batch_size': 396, 'activation': 'relu'} F1=0.96252
+| [39m18       [39m | [39m0.9599518[39m | [39m968      [39m | [39mrelu     [39m |
+BO evaluation 18/30: {'batch_size': 968, 'activation': 'relu'} F1=0.95995
+| [39m19       [39m | [39m0.9620235[39m | [39m437      [39m | [39msigmoid  [39m |
+BO evaluation 19/30: {'batch_size': 437, 'activation': 'sigmoid'} F1=0.96202
+| [39m20       [39m | [39m0.9626536[39m | [39m608      [39m | [39mrelu     [39m |
+BO evaluation 20/30: {'batch_size': 608, 'activation': 'relu'} F1=0.96265
+| [39m21       [39m | [39m0.9629893[39m | [39m76       [39m | [39mrelu     [39m |
+BO evaluation 21/30: {'batch_size': 76, 'activation': 'relu'} F1=0.96299
+| [39m22       [39m | [39m0.9560320[39m | [39m610      [39m | [39mtanh     [39m |
+BO evaluation 22/30: {'batch_size': 610, 'activation': 'tanh'} F1=0.95603
+| [39m23       [39m | [39m0.9621150[39m | [39m607      [39m | [39mrelu     [39m |
+BO evaluation 23/30: {'batch_size': 607, 'activation': 'relu'} F1=0.96212
+| [39m24       [39m | [39m0.9625648[39m | [39m196      [39m | [39msigmoid  [39m |
+BO evaluation 24/30: {'batch_size': 196, 'activation': 'sigmoid'} F1=0.96256
+| [39m25       [39m | [39m0.9615293[39m | [39m198      [39m | [39mrelu     [39m |
+BO evaluation 25/30: {'batch_size': 198, 'activation': 'relu'} F1=0.96153
+| [39m26       [39m | [39m0.9540150[39m | [39m126      [39m | [39mtanh     [39m |
+BO evaluation 26/30: {'batch_size': 126, 'activation': 'tanh'} F1=0.95402
+| [39m27       [39m | [39m0.9613579[39m | [39m912      [39m | [39msigmoid  [39m |
+BO evaluation 27/30: {'batch_size': 912, 'activation': 'sigmoid'} F1=0.96136
+| [39m28       [39m | [39m0.9625141[39m | [39m484      [39m | [39msigmoid  [39m |
+BO evaluation 28/30: {'batch_size': 484, 'activation': 'sigmoid'} F1=0.96251
+| [39m29       [39m | [39m0.9630399[39m | [39m75       [39m | [39mrelu     [39m |
+BO evaluation 29/30: {'batch_size': 75, 'activation': 'relu'} F1=0.96304
+| [39m30       [39m | [39m0.9576166[39m | [39m75       [39m | [39mtanh     [39m |
+BO evaluation 30/30: {'batch_size': 75, 'activation': 'tanh'} F1=0.95762
+BO evaluation 30/30: {'batch_size': 75, 'activation': 'tanh'} F1=0.95762

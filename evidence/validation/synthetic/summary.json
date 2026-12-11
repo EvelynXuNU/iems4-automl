@@ -1,0 +1,102 @@
+{
+  "aggregate": {
+    "bo": {
+      "mean_regret": 0.0,
+      "success_fraction": 1.0
+    },
+    "ga": {
+      "mean_regret": 0.09800000000000002,
+      "success_fraction": 0.0
+    },
+    "random": {
+      "mean_regret": 0.0040000000000000036,
+      "success_fraction": 0.0
+    }
+  },
+  "budget": 18,
+  "domain_size": 48,
+  "flat_bo_unique_evaluations": 10,
+  "flat_ga_duplicate_proposals": 369,
+  "flat_ga_unique_evaluations": 18,
+  "hypothesis": "Optimizers should reduce regret on a known mixed objective; flat fitness should not stall either method.",
+  "interpretation": "Exact finite-domain regret tests optimizer behavior, not performance guarantees on neural networks. GA final-generation regret can exceed best-seen regret because survival is age-based.",
+  "oracle_candidate": {
+    "activation": "tanh",
+    "batch_size": 23
+  },
+  "oracle_fitness": 1.0,
+  "records": [
+    {
+      "best_seen_regret": 0.0,
+      "found_exact_optimum": false,
+      "method": "ga",
+      "regret": 0.14400000000000002,
+      "seed": 1,
+      "selected_fitness": 0.856
+    },
+    {
+      "best_seen_regret": 0.0,
+      "found_exact_optimum": true,
+      "method": "bo",
+      "regret": 0.0,
+      "seed": 1,
+      "selected_fitness": 1.0
+    },
+    {
+      "best_seen_regret": 0.0040000000000000036,
+      "found_exact_optimum": false,
+      "method": "random",
+      "regret": 0.0040000000000000036,
+      "seed": 1,
+      "selected_fitness": 0.996
+    },
+    {
+      "best_seen_regret": 0.0040000000000000036,
+      "found_exact_optimum": false,
+      "method": "ga",
+      "regret": 0.0040000000000000036,
+      "seed": 2,
+      "selected_fitness": 0.996
+    },
+    {
+      "best_seen_regret": 0.0,
+      "found_exact_optimum": true,
+      "method": "bo",
+      "regret": 0.0,
+      "seed": 2,
+      "selected_fitness": 1.0
+    },
+    {
+      "best_seen_regret": 0.0040000000000000036,
+      "found_exact_optimum": false,
+      "method": "random",
+      "regret": 0.0040000000000000036,
+      "seed": 2,
+      "selected_fitness": 0.996
+    },
+    {
+      "best_seen_regret": 0.016000000000000014,
+      "found_exact_optimum": false,
+      "method": "ga",
+      "regret": 0.14600000000000002,
+      "seed": 3,
+      "selected_fitness": 0.854
+    },
+    {
+      "best_seen_regret": 0.0,
+      "found_exact_optimum": true,
+      "method": "bo",
+      "regret": 0.0,
+      "seed": 3,
+      "selected_fitness": 1.0
+    },
+    {
+      "best_seen_regret": 0.0040000000000000036,
+      "found_exact_optimum": false,
+      "method": "random",
+      "regret": 0.0040000000000000036,
+      "seed": 3,
+      "selected_fitness": 0.996
+    }
+  ]
+}

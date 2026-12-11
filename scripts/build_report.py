@@ -24,7 +24,11 @@ STORY=[]
 PAGE_HEIGHTS=[]
 
 
-def read(path): return json.loads((ROOT/path).read_text())
+def read(path):
+    target=ROOT/path
+    if not target.exists() and str(path).startswith('runs/evidence_momentum/validation/ml/'):
+        target=ROOT/str(path).replace('runs/evidence_momentum/validation/ml/', 'runs/evidence/validation/ml/', 1)
+    return json.loads(target.read_text())
 def p(text,bold=False): return Paragraph(text,BOLD if bold else STYLE)
 def code(text): return Paragraph(text.replace('&','&amp;').replace('<','&lt;').replace(' ','&nbsp;').replace('\n','<br/>'),CODE)
 def table(rows,widths=None):
@@ -57,6 +61,8 @@ def main():
     selected=read('runs/audit/selected_convergence.json')['records']
     finals={m:read(f'runs/final/{m}_final.json') for m in ['ga','bo']}
     manifest=read('runs/main/decisions.json')
+    parent_probabilities=[i['fitness']/sum(v['fitness'] for v in g['population'])
+                          for g in ga['generations'] for i in g['population']]
     repo_status=ROOT/'reports/repository.json'
     repository=read('reports/repository.json') if repo_status.exists() else {
         'username':'EvelynXuNU','name':'iems4-automl',
@@ -83,7 +89,7 @@ def main():
 
     page('1. Genetic Algorithm: method, edge cases, and required plot',[
         p('A chromosome is [B, activation]. Ten distinct initial candidates are sampled uniformly. Roulette selection samples two parents with replacement, proportional to validation fitness. The single internal crossover point exchanges the activation genes; one of the two children is selected at random. Each gene mutates independently with probability 0.25; mutation samples from the full valid integer or categorical domain.'),
-        p('Each generation produces five children. All incumbents age by one; the five oldest are removed, breaking equal-age ties by earlier birth ID. Newborns have age zero. Fitness has no role in survival, and there is no historical-best elitism. All-zero roulette fitness becomes uniform; nonfinite or out-of-range fitness aborts rather than becoming a usable score.'),
+        p(f'Each generation produces five children. Incumbents age by one; the five oldest are removed, breaking ties by earlier birth ID. Newborns start at zero. Fitness has no role in survival; there is no historical-best elitism. All-zero roulette fitness becomes uniform; invalid fitness aborts. Seed-1 parent probabilities span {min(parent_probabilities):.4f}-{max(parent_probabilities):.4f}, close to uniform 0.1: these similar F1 values produce weak selection pressure.'),
         figure('ga_population',2.8),
         p('Figure 1. Mean and maximum fitness of the actual population at every generation, for the preselected seed-1 run. Generation 0 is the initial population. These are population statistics, not an accumulated historical maximum.'),
         p(f'The last-generation winner is <b>B={ga["winner"]["batch_size"]}, {act(ga["winner"])}</b>, validation macro-F1 <b>{f(ga["winner_fitness"])}</b>; historical best is {f(ga["historical_best"])}. The final population, winner ID, parentage, and every individual\'s age are retained in result.json.'),
@@ -162,8 +168,8 @@ def main():
         p(f'Seed 1 chooses ReLU for both: GA B={ga["winner"]["batch_size"]}, BO B={bo["winner"]["batch_size"]}. GA handles irregular mixed objectives and parallel fitness evaluation, but aging can discard elites. BO guides expensive evaluations using past scores, but adds surrogate overhead and kernel/acquisition sensitivity. Random search is competitive here; superiority is not established. Shared caches and concurrent execution preclude cold-start speed claims.')])
 
     final_rows=[['Method','B / activation','Epochs','Test macro-F1']]
-    for m,r in finals.items(): final_rows.append([m.upper(),f'{r["candidate"]["batch_size"]} / {act(r["candidate"])}',r['epochs'],f(r['test']['macro_f1'])])
-    unmatched={m:(f(r['test_without_exact_training_matches']['macro_f1'])
+    for m,r in finals.items(): final_rows.append([m.upper(),f'{r["candidate"]["batch_size"]} / {act(r["candidate"])}',r['epochs'],f"{r['test']['macro_f1']:.5f}"])
+    unmatched={m:(f"{r['test_without_exact_training_matches']['macro_f1']:.5f}"
                   if r['test_without_exact_training_matches'] is not None else 'undefined')
                for m,r in finals.items()}
     page('Frozen final evaluation: fresh combined-data models',[
@@ -172,13 +178,13 @@ def main():
         p('Figure 6. Training macro-F1 versus every full combined-data epoch for both selected configurations. These curves contain no test or validation feedback. Final duration is fixed rather than claiming a newly measured convergence point on the larger dataset.'),
         table(final_rows,[65,190,75,138]),
         p(f'The held-out digit test subset contains {finals["ga"]["test_examples"]} examples. The final command writes a test-access ledger before loading it, then retains numeric model weights, exact predictions, per-class F1, and confusion matrices. The final metrics were independently recomputed from those saved predictions. Identical reruns reuse saved results. No search or model/protocol decision was changed in response to these test scores.'),
-        p(f'Post-freeze exact-image audit found {finals["ga"]["test_examples_with_exact_training_match"]} test examples matching combined training images. Excluding matches gives macro-F1 GA {unmatched["ga"]}, BO {unmatched["bo"]}. This is reporting-only sensitivity analysis; primary test scores and frozen training remain unchanged. One test set and one final seed limit conclusions about new writers and training randomness.')])
+        p(f'Post-freeze exact-image audit found {finals["ga"]["test_examples_with_exact_training_match"]} test examples matching combined training images. Excluding matches gives macro-F1 GA {unmatched["ga"]}, BO {unmatched["bo"]}. This reporting-only sensitivity analysis leaves primary scores and frozen training unchanged. The primary test difference is only {abs(finals["ga"]["test"]["macro_f1"]-finals["bo"]["test"]["macro_f1"]):.6f}; one test set and one final seed do not establish superiority.')])
 
     page('Reproduction, limitations, and the additional three months',[
         p('From the repository root, create and activate a Python virtual environment (README gives commands). Put the original course train_data.npy and test_data.npy under Assignment3-data/; raw data is excluded. The validated Python 3.9.6 environment uses NumPy 2.0.2, scikit-learn 1.6.1, SciPy 1.13.1, and bayesian-optimization 3.1.0. All versions are recorded in requirements-lock.txt.'),
         code('python -m pip install -r requirements-lock.txt\npython -m pip install -e . --no-deps\npython -m automl.cli prepare\npython -m pytest -q'),
         p('The all suite runs mechanics, synthetic recovery, and all ML experiments described on pages 4-7. Extra operators and grid commands run the 120 aging interventions, 180 GA ablations, and 21-point batch landscape. README documents every hypothesis and interpretation.'),
-        code('python -m automl.cli validate --suite all \\\n  --out runs/evidence --config configs/main.json\npython -m scripts.extra_validation operators\npython -m scripts.extra_validation grid\npython scripts/run_study.py\npython -m scripts.extra_validation winners\npython -m scripts.extra_validation summary'),
+        code('python -m automl.cli validate --suite all \\\n  --out runs/evidence --config configs/main.json\npython -m scripts.extra_validation operators\npython -m scripts.extra_validation grid\npython scripts/run_study.py\npython -m scripts.extra_validation winners\npython -m scripts.extra_validation replay \\\n  --ml-evidence runs/evidence/validation/ml\npython -m scripts.extra_validation summary'),
         p('After reviewing validation, freeze and evaluate once. Saved evidence/ contains results and logs; fresh execution regenerates runs/. Report and plot source are in scripts/.'),
         code('python -m automl.cli freeze \\\n  runs/main/ga_seed1/result.json \\\n  runs/main/bo_seed1/result.json --out runs/main\npython -m automl.cli final'),
         p('<b>With three more months:</b> month 1, use nested writer-aware validation and many training/search seeds to quantify selection bias. Month 2, measure a denser batch/activation reference, extend convergence audits, and compare equal-update, equal-epoch, and equal-compute budgets. Month 3, investigate near-duplicates and writer shift, and pre-register a separately authorized fresh test evaluation. Ablate GA duplicate retirement and BO kernel assumptions without reusing this test set for decisions.'),

@@ -9,7 +9,7 @@ from pathlib import Path
 
 import numpy as np
 
-from automl.common import Candidate, TrainConfig, read_json, save_json
+from automl.common import Candidate, TrainConfig, file_hash, read_json, save_json
 from automl.data import load_prepared
 from automl.search import Individual, genetic_search, replace_oldest
 from automl.training import Evaluator, fit
@@ -99,13 +99,18 @@ def summary():
         for method in ['ga','bo','random']:
             path=Path(f'runs/main/{method}_seed{seed}/result.json');r=read_json(path)
             assert r['complete'] and r['budget']==30 and r['evaluator_signature']==ev.signature
-            assert len(r['trials'])==30 and len({tuple(t['candidate'].values()) for t in r['trials']})==30
+            assert len(r['trials'])==30 and len({Candidate(**t['candidate']) for t in r['trials']})==30
+            assert r['settings']['low']==16 and r['settings']['high']==1024
+            assert r['run_identity']['search_code']==file_hash('automl/search.py')
             assert all(c['status']=='converged' for c in r['objective_calls'])
             if method=='ga':
+                assert r['settings']['population_size']==10 and r['settings']['offspring']==5
+                assert r['settings']['mutation']==.25
                 population=r['generations'][-1]['population']
                 expected=max(population,key=lambda i:(i['fitness'],-i['id']))
                 assert expected['candidate']==r['winner'] and expected['id']==r['winner_id']
                 for g in r['generations']:
+                    assert len(g['population'])==10
                     scores=[i['fitness'] for i in g['population']]
                     assert np.isclose(g['mean'],np.mean(scores)) and g['maximum']==max(scores)
             selected=ev.evaluate(Candidate(**r['winner']))

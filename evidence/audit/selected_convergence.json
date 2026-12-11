@@ -1,0 +1,33 @@
+{
+  "hypothesis": "The actual selected objectives should be stable under twice their stopping duration.",
+  "records": [
+    {
+      "base_f1": 0.9626572607552777,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 530
+      },
+      "epochs": 429,
+      "extended_f1": 0.9631880799607092,
+      "f1_change": 0.0005308192054315208,
+      "fresh_prefix_matches_cached_trace": true,
+      "method": "ga",
+      "within_predeclared_threshold": true
+    },
+    {
+      "base_f1": 0.9646701209918159,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 51
+      },
+      "epochs": 117,
+      "extended_f1": 0.9646748422075577,
+      "f1_change": 4.721215741798623e-06,
+      "fresh_prefix_matches_cached_trace": true,
+      "method": "bo",
+      "within_predeclared_threshold": true
+    }
+  ],
+  "test_accessed": false,
+  "threshold": 0.01
+}

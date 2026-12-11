@@ -1,0 +1,482 @@
+{
+  "experiments": {
+    "convergence": {
+      "hypothesis": "Doubling the selected training duration should not materially change validation F1 or reverse rankings.",
+      "interpretation": "The 0.01 absolute macro-F1 threshold was declared before these main-protocol audits. Exceedances or rank reversals challenge the convergence protocol; inspect before main search.",
+      "material_f1_change_threshold": 0.01,
+      "probes": [
+        {
+          "base_epochs": 104,
+          "base_f1": 0.9733286568264731,
+          "base_loss": 0.00017934625142677018,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "extended_f1": 0.9733286568264731,
+          "extended_loss": 8.660918839761134e-05,
+          "f1_change": 0.0
+        },
+        {
+          "base_epochs": 228,
+          "base_f1": 0.953418042596816,
+          "base_loss": 0.0022766241757193875,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 128
+          },
+          "extended_f1": 0.9565898173263772,
+          "extended_loss": 0.0009139247188475312,
+          "f1_change": 0.0031717747295612053
+        },
+        {
+          "base_epochs": 1757,
+          "base_f1": 0.9613428817206426,
+          "base_loss": 0.01989019725293346,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 1024
+          },
+          "extended_f1": 0.9623566764451086,
+          "extended_loss": 0.005908613709172074,
+          "f1_change": 0.001013794724465944
+        }
+      ],
+      "rank_correlation": 1.0,
+      "within_material_change_threshold": true
+    },
+    "restricted_ml_oracle": {
+      "domain": [
+        {
+          "activation": "relu",
+          "batch_size": 16
+        },
+        {
+          "activation": "sigmoid",
+          "batch_size": 16
+        },
+        {
+          "activation": "tanh",
+          "batch_size": 16
+        },
+        {
+          "activation": "relu",
+          "batch_size": 17
+        },
+        {
+          "activation": "sigmoid",
+          "batch_size": 17
+        },
+        {
+          "activation": "tanh",
+          "batch_size": 17
+        },
+        {
+          "activation": "relu",
+          "batch_size": 18
+        },
+        {
+          "activation": "sigmoid",
+          "batch_size": 18
+        },
+        {
+          "activation": "tanh",
+          "batch_size": 18
+        }
+      ],
+      "hypothesis": "Each search should recover competitive configurations against an exactly measured ML reference.",
+      "interpretation": "Exact only for B in {16,17,18}; this diagnoses activation choice and search behavior, not full-range optimality.",
+      "oracle_f1": 0.9733286568264731,
+      "records": [
+        {
+          "method": "ga",
+          "regret": 0.0,
+          "seed": 1,
+          "selected_f1": 0.9733286568264731
+        },
+        {
+          "method": "bo",
+          "regret": 0.0,
+          "seed": 1,
+          "selected_f1": 0.9733286568264731
+        },
+        {
+          "method": "random",
+          "regret": 0.0,
+          "seed": 1,
+          "selected_f1": 0.9733286568264731
+        },
+        {
+          "method": "ga",
+          "regret": 0.0038025614113129658,
+          "seed": 2,
+          "selected_f1": 0.9695260954151601
+        },
+        {
+          "method": "bo",
+          "regret": 0.0,
+          "seed": 2,
+          "selected_f1": 0.9733286568264731
+        },
+        {
+          "method": "random",
+          "regret": 0.0,
+          "seed": 2,
+          "selected_f1": 0.9733286568264731
+        },
+        {
+          "method": "ga",
+          "regret": 0.0038025614113129658,
+          "seed": 3,
+          "selected_f1": 0.9695260954151601
+        },
+        {
+          "method": "bo",
+          "regret": 0.0,
+          "seed": 3,
+          "selected_f1": 0.9733286568264731
+        },
+        {
+          "method": "random",
+          "regret": 0.0,
+          "seed": 3,
+          "selected_f1": 0.9733286568264731
+        }
+      ],
+      "scores": [
+        {
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "f1": 0.9733286568264731
+        },
+        {
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 16
+          },
+          "f1": 0.9640424483951395
+        },
+        {
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 16
+          },
+          "f1": 0.9637459692961045
+        },
+        {
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 17
+          },
+          "f1": 0.9695260954151601
+        },
+        {
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 17
+          },
+          "f1": 0.9652121983892965
+        },
+        {
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 17
+          },
+          "f1": 0.9621481612744139
+        },
+        {
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 18
+          },
+          "f1": 0.9671954120260098
+        },
+        {
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 18
+          },
+          "f1": 0.9636300344502375
+        },
+        {
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 18
+          },
+          "f1": 0.9635099806564801
+        }
+      ],
+      "search_budget": 6
+    },
+    "shuffled_labels": {
+      "flag_above_null": false,
+      "hypothesis": "Training on permuted labels should yield validation scores near a class-balanced chance baseline.",
+      "interpretation": "A high score warrants investigation of leakage or unexpected structure; one flag is not proof of leakage.",
+      "null_99th_percentile": 0.11358334892587102,
+      "null_mean": 0.09975066804420303,
+      "train_f1": 0.5187067376518424,
+      "validation_f1": 0.09422822677495138
+    },
+    "tiny_overfit": {
+      "diagnostic_threshold": 0.98,
+      "epochs": 400,
+      "examples": 120,
+      "hypothesis": "A sufficiently expressive network should memorize 120 balanced examples.",
+      "pass": true,
+      "train_f1": 1.0
+    },
+    "training_seed_sensitivity": {
+      "hypothesis": "An apparent hyperparameter advantage should exceed ordinary training-seed variability.",
+      "interpretation": "Report score spreads; small single-seed differences cannot establish superiority.",
+      "records": [
+        {
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "epochs": 104,
+          "seed": 1,
+          "validation_f1": 0.9675284180943888
+        },
+        {
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "epochs": 104,
+          "seed": 2,
+          "validation_f1": 0.9669768497246013
+        },
+        {
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "epochs": 104,
+          "seed": 3,
+          "validation_f1": 0.9690495755052941
+        },
+        {
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 128
+          },
+          "epochs": 226,
+          "seed": 1,
+          "validation_f1": 0.9583314369086187
+        },
+        {
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 128
+          },
+          "epochs": 228,
+          "seed": 2,
+          "validation_f1": 0.9528264707971964
+        },
+        {
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 128
+          },
+          "epochs": 226,
+          "seed": 3,
+          "validation_f1": 0.9555399879198546
+        },
+        {
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 1024
+          },
+          "epochs": 1748,
+          "seed": 1,
+          "validation_f1": 0.954411836189269
+        },
+        {
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 1024
+          },
+          "epochs": 1765,
+          "seed": 2,
+          "validation_f1": 0.9532355314715477
+        },
+        {
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 1024
+          },
+          "epochs": 1767,
+          "seed": 3,
+          "validation_f1": 0.9549335296210792
+        }
+      ]
+    },
+    "writer_disjoint": {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 128
+      },
+      "group_train_examples": 7653,
+      "group_validation": {
+        "confusion_matrix": [
+          [
+            197,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            216,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            169,
+            5,
+            2,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            3,
+            0,
+            1,
+            180,
+            0,
+            7,
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            0,
+            6,
+            0,
+            157,
+            0,
+            5,
+            1,
+            0,
+            2
+          ],
+          [
+            4,
+            1,
+            0,
+            2,
+            0,
+            144,
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            168,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            3,
+            0,
+            0,
+            190,
+            0,
+            4
+          ],
+          [
+            5,
+            1,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            167,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            6,
+            3,
+            177
+          ]
+        ],
+        "macro_f1": 0.9457594850944322,
+        "per_class_f1": [
+          0.9539951573849879,
+          0.9863013698630136,
+          0.9362880886426593,
+          0.9278350515463918,
+          0.9345238095238095,
+          0.9260450160771704,
+          0.9627507163323782,
+          0.9547738693467337,
+          0.943502824858757,
+          0.9315789473684211
+        ]
+      },
+      "group_validation_examples": 1864,
+      "hypothesis": "Image-level validation may be optimistic when writers overlap.",
+      "interpretation": "This tests split sensitivity with unequal sample counts; it does not isolate writer shift causally.",
+      "pooled_validation_f1": 0.9603210745246556,
+      "status": "converged",
+      "writer_overlap": 0
+    }
+  },
+  "protocol": {
+    "abs_tolerance": 0.0005,
+    "hidden": 64,
+    "learning_rate": 0.05,
+    "max_epochs": 4000,
+    "min_epochs": 100,
+    "momentum": 0.9,
+    "plateau_windows": 5,
+    "relative_tolerance": 0.002,
+    "threads": 1,
+    "window": 25
+  },
+  "test_accessed": false,
+  "training_seed": 17
+}

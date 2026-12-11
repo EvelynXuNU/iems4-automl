@@ -1,0 +1,29 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 51
+      },
+      "epochs_match_frozen_rule": true,
+      "method": "bo",
+      "source_selection_matches_manifest": true,
+      "test_macro_f1_independently_recomputed": 0.9673658119085605,
+      "training_curve_endpoint_matches_saved_weights": true
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 530
+      },
+      "epochs_match_frozen_rule": true,
+      "method": "ga",
+      "source_selection_matches_manifest": true,
+      "test_macro_f1_independently_recomputed": 0.9673313392723918,
+      "training_curve_endpoint_matches_saved_weights": true
+    }
+  ],
+  "held_out_labels_source": "predictions saved by the final command, after freeze",
+  "raw_test_file_loaded": false
+}

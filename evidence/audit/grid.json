@@ -1,0 +1,230 @@
+{
+  "complete": true,
+  "hypothesis": "A broad measured grid checks activation/batch trends and challenges search quality.",
+  "interpretation": "21 converged configurations form a reference grid, not an oracle over all 3,027 configurations. It is diagnostic; final selections remain seed-1 GA/BO outputs.",
+  "protocol": {
+    "abs_tolerance": 0.0005,
+    "hidden": 64,
+    "learning_rate": 0.05,
+    "max_epochs": 4000,
+    "min_epochs": 100,
+    "momentum": 0.9,
+    "plateau_windows": 5,
+    "relative_tolerance": 0.002,
+    "threads": 1,
+    "window": 25
+  },
+  "records": [
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 16
+      },
+      "clean_f1": 0.9732621784517234,
+      "epochs": 104,
+      "key": "295df99debd73d605dd8f5fb27e1539304a462fa85d4e84cfdf55505a0693fc5",
+      "validation_f1": 0.9733286568264731
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 16
+      },
+      "clean_f1": 0.9639536592767637,
+      "epochs": 155,
+      "key": "313baa3c7d382a80df3c8246dead466794d77abedf710295ba0d308ad2297160",
+      "validation_f1": 0.9640424483951395
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 16
+      },
+      "clean_f1": 0.9636409952907347,
+      "epochs": 104,
+      "key": "1038d6150897ec518f1459deffd5dad9a6f7c7eb20032be52789290937d4547b",
+      "validation_f1": 0.9637459692961045
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 32
+      },
+      "clean_f1": 0.9673082233566384,
+      "epochs": 104,
+      "key": "e0912bf1d4bb53d3712f8e5b9f1c1c97c7e5c7b90b39513535453acd92fce8c9",
+      "validation_f1": 0.9673840022008932
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 32
+      },
+      "clean_f1": 0.9634842524328227,
+      "epochs": 221,
+      "key": "17f4b362730c2cb43be88079d344f413f8da6641ff6f269c95a3fba5ee9226bc",
+      "validation_f1": 0.9635738262169303
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 32
+      },
+      "clean_f1": 0.9597343277060475,
+      "epochs": 114,
+      "key": "648f6dba3d39e87f521bcd6c6bc2db908b5b66fe8a8fe7acbeeeed99607416f8",
+      "validation_f1": 0.9598467613583253
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 64
+      },
+      "clean_f1": 0.9624429062110371,
+      "epochs": 131,
+      "key": "ae4ac7d8e7898769a58d48f3b66aa9177681a8b7f0d3388d10c59c41673e1b70",
+      "validation_f1": 0.962529935979199
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 64
+      },
+      "clean_f1": 0.9645147087713944,
+      "epochs": 327,
+      "key": "1d0672ce2baab2397fdb12cd817f92e0dd44c04631248f131b6b3b8e96606b55",
+      "validation_f1": 0.9646051692324876
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 64
+      },
+      "clean_f1": 0.958537163967031,
+      "epochs": 158,
+      "key": "72fa492460f29238a6a0141a7140c22720370253e0af4ae8a6c1b0be599986ca",
+      "validation_f1": 0.9586536186539398
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 128
+      },
+      "clean_f1": 0.9602166830618085,
+      "epochs": 188,
+      "key": "59ae8ecfdd181197c181178a65a74cc7ceafe104ee251e8ecc6b34c0c875e035",
+      "validation_f1": 0.9603210745246556
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 128
+      },
+      "clean_f1": 0.9613415568538967,
+      "epochs": 491,
+      "key": "8a151ff87f524f3edbb2658c88aa0363c07a756f7c2d6915cf4db45ae4da07eb",
+      "validation_f1": 0.9614365159903867
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 128
+      },
+      "clean_f1": 0.9532753759782931,
+      "epochs": 228,
+      "key": "023f2f1433a65d435de19a4641f67c06e11a61a8715143e5c96f325a02c0b307",
+      "validation_f1": 0.953418042596816
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 256
+      },
+      "clean_f1": 0.9614157218418005,
+      "epochs": 283,
+      "key": "c744166fda1290274da2f1e53a6bdc256a89f753a9dcd07222f6526e32a8dbe4",
+      "validation_f1": 0.9615092871198538
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 256
+      },
+      "clean_f1": 0.9613558169750342,
+      "epochs": 759,
+      "key": "8022447925e4a0c6c32290481fa1fe6fa6351a83cc57a561c7d36beac1141bf9",
+      "validation_f1": 0.9614451506803869
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 256
+      },
+      "clean_f1": 0.9564219413900025,
+      "epochs": 340,
+      "key": "27527d875bdfead4734795ce74054c60a880af4d28b2f7ea52a66c8a98af924c",
+      "validation_f1": 0.9565405789379285
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 512
+      },
+      "clean_f1": 0.960872834220005,
+      "epochs": 428,
+      "key": "bc6ef2ee7d0e1da701221a0209c03dfaa4359f38eccbff369753c8e3314ecf38",
+      "validation_f1": 0.9609584904180097
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 512
+      },
+      "clean_f1": 0.9624278501910428,
+      "epochs": 1189,
+      "key": "c0b7d967160399e4d1338f03fb194c69017c476ef8d4497306e1bf1633331639",
+      "validation_f1": 0.9625141345901259
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 512
+      },
+      "clean_f1": 0.954340709403675,
+      "epochs": 520,
+      "key": "f8dd9bd2b2963152e9b23a2708f2df72d7ce338d239756a29372f89ee4654c45",
+      "validation_f1": 0.9544646493283693
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 1024
+      },
+      "clean_f1": 0.9604176274031738,
+      "epochs": 636,
+      "key": "56b5ac3477f438e2eaab585602ffd6922947412359a97c43f374dcfa93d6a674",
+      "validation_f1": 0.9605059178153643
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 1024
+      },
+      "clean_f1": 0.9612514573247319,
+      "epochs": 1757,
+      "key": "f67417b5b3f897e055e10c8b68a6652fbf7b5c24ff1a050d8f148b4bb1a61a75",
+      "validation_f1": 0.9613428817206426
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 1024
+      },
+      "clean_f1": 0.9559426363012362,
+      "epochs": 781,
+      "key": "202ffc49efee15e92ce1a36f4b1bff053be208155bc43f14d659d63f27f30a57",
+      "validation_f1": 0.9560553495580691
+    }
+  ],
+  "test_accessed": false
+}

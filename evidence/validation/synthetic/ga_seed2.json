@@ -1,0 +1,896 @@
+{
+  "budget": 18,
+  "complete": true,
+  "duplicate_proposals": 29,
+  "generations": [
+    {
+      "generation": 0,
+      "maximum": 0.9359999999999999,
+      "mean": 0.7496666666666667,
+      "population": [
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 22
+          },
+          "fitness": 0.746,
+          "id": 0,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 29
+          },
+          "fitness": 0.726,
+          "id": 1,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 20
+          },
+          "fitness": 0.714,
+          "id": 2,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 19
+          },
+          "fitness": 0.9359999999999999,
+          "id": 3,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 28
+          },
+          "fitness": 0.77,
+          "id": 4,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 17
+          },
+          "fitness": 0.606,
+          "id": 5,
+          "origin": "initial",
+          "parents": []
+        }
+      ],
+      "removed": [],
+      "unique_genomes": 6
+    },
+    {
+      "generation": 1,
+      "maximum": 0.996,
+      "mean": 0.8099999999999999,
+      "population": [
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 19
+          },
+          "fitness": 0.9359999999999999,
+          "id": 3,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 28
+          },
+          "fitness": 0.77,
+          "id": 4,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 17
+          },
+          "fitness": 0.606,
+          "id": 5,
+          "origin": "initial",
+          "parents": []
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 22
+          },
+          "fitness": 0.866,
+          "id": 6,
+          "origin": "crossover+mutation",
+          "parents": [
+            1,
+            0
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 22
+          },
+          "fitness": 0.996,
+          "id": 7,
+          "origin": "crossover+mutation",
+          "parents": [
+            3,
+            0
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 19
+          },
+          "fitness": 0.6859999999999999,
+          "id": 8,
+          "origin": "crossover+mutation",
+          "parents": [
+            3,
+            5
+          ]
+        }
+      ],
+      "removed": [
+        0,
+        1,
+        2
+      ],
+      "unique_genomes": 6
+    },
+    {
+      "generation": 2,
+      "maximum": 0.996,
+      "mean": 0.83,
+      "population": [
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 22
+          },
+          "fitness": 0.866,
+          "id": 6,
+          "origin": "crossover+mutation",
+          "parents": [
+            1,
+            0
+          ]
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 22
+          },
+          "fitness": 0.996,
+          "id": 7,
+          "origin": "crossover+mutation",
+          "parents": [
+            3,
+            0
+          ]
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "sigmoid",
+            "batch_size": 19
+          },
+          "fitness": 0.6859999999999999,
+          "id": 8,
+          "origin": "crossover+mutation",
+          "parents": [
+            3,
+            5
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 28
+          },
+          "fitness": 0.9,
+          "id": 9,
+          "origin": "crossover+mutation",
+          "parents": [
+            3,
+            4
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 19
+          },
+          "fitness": 0.8059999999999999,
+          "id": 10,
+          "origin": "crossover+mutation",
+          "parents": [
+            4,
+            8
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 17
+          },
+          "fitness": 0.726,
+          "id": 11,
+          "origin": "crossover+mutation",
+          "parents": [
+            6,
+            4
+          ]
+        }
+      ],
+      "removed": [
+        3,
+        4,
+        5
+      ],
+      "unique_genomes": 6
+    },
+    {
+      "generation": 3,
+      "maximum": 0.996,
+      "mean": 0.8263333333333334,
+      "population": [
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 28
+          },
+          "fitness": 0.9,
+          "id": 9,
+          "origin": "crossover+mutation",
+          "parents": [
+            3,
+            4
+          ]
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 19
+          },
+          "fitness": 0.8059999999999999,
+          "id": 10,
+          "origin": "crossover+mutation",
+          "parents": [
+            4,
+            8
+          ]
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 17
+          },
+          "fitness": 0.726,
+          "id": 11,
+          "origin": "crossover+mutation",
+          "parents": [
+            6,
+            4
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 17
+          },
+          "fitness": 0.856,
+          "id": 12,
+          "origin": "crossover+mutation",
+          "parents": [
+            7,
+            9
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 24
+          },
+          "fitness": 0.996,
+          "id": 13,
+          "origin": "crossover+mutation",
+          "parents": [
+            8,
+            7
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "fitness": 0.674,
+          "id": 14,
+          "origin": "crossover+mutation",
+          "parents": [
+            11,
+            11
+          ]
+        }
+      ],
+      "removed": [
+        6,
+        7,
+        8
+      ],
+      "unique_genomes": 6
+    },
+    {
+      "generation": 4,
+      "maximum": 0.996,
+      "mean": 0.8553333333333333,
+      "population": [
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 17
+          },
+          "fitness": 0.856,
+          "id": 12,
+          "origin": "crossover+mutation",
+          "parents": [
+            7,
+            9
+          ]
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 24
+          },
+          "fitness": 0.996,
+          "id": 13,
+          "origin": "crossover+mutation",
+          "parents": [
+            8,
+            7
+          ]
+        },
+        {
+          "age": 1,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 16
+          },
+          "fitness": 0.674,
+          "id": 14,
+          "origin": "crossover+mutation",
+          "parents": [
+            11,
+            11
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 16
+          },
+          "fitness": 0.804,
+          "id": 15,
+          "origin": "crossover+mutation",
+          "parents": [
+            14,
+            14
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "relu",
+            "batch_size": 24
+          },
+          "fitness": 0.866,
+          "id": 16,
+          "origin": "crossover+mutation",
+          "parents": [
+            14,
+            13
+          ]
+        },
+        {
+          "age": 0,
+          "candidate": {
+            "activation": "tanh",
+            "batch_size": 27
+          },
+          "fitness": 0.9359999999999999,
+          "id": 17,
+          "origin": "crossover+mutation",
+          "parents": [
+            10,
+            9
+          ]
+        }
+      ],
+      "removed": [
+        9,
+        10,
+        11
+      ],
+      "unique_genomes": 6
+    }
+  ],
+  "historical_best": 0.996,
+  "individuals": [
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 22
+      },
+      "fitness": 0.746,
+      "id": 0,
+      "origin": "initial",
+      "parents": []
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 29
+      },
+      "fitness": 0.726,
+      "id": 1,
+      "origin": "initial",
+      "parents": []
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 20
+      },
+      "fitness": 0.714,
+      "id": 2,
+      "origin": "initial",
+      "parents": []
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 19
+      },
+      "fitness": 0.9359999999999999,
+      "id": 3,
+      "origin": "initial",
+      "parents": []
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 28
+      },
+      "fitness": 0.77,
+      "id": 4,
+      "origin": "initial",
+      "parents": []
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 17
+      },
+      "fitness": 0.606,
+      "id": 5,
+      "origin": "initial",
+      "parents": []
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 22
+      },
+      "fitness": 0.866,
+      "id": 6,
+      "origin": "crossover+mutation",
+      "parents": [
+        1,
+        0
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 22
+      },
+      "fitness": 0.996,
+      "id": 7,
+      "origin": "crossover+mutation",
+      "parents": [
+        3,
+        0
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 19
+      },
+      "fitness": 0.6859999999999999,
+      "id": 8,
+      "origin": "crossover+mutation",
+      "parents": [
+        3,
+        5
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 28
+      },
+      "fitness": 0.9,
+      "id": 9,
+      "origin": "crossover+mutation",
+      "parents": [
+        3,
+        4
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 19
+      },
+      "fitness": 0.8059999999999999,
+      "id": 10,
+      "origin": "crossover+mutation",
+      "parents": [
+        4,
+        8
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 17
+      },
+      "fitness": 0.726,
+      "id": 11,
+      "origin": "crossover+mutation",
+      "parents": [
+        6,
+        4
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 17
+      },
+      "fitness": 0.856,
+      "id": 12,
+      "origin": "crossover+mutation",
+      "parents": [
+        7,
+        9
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 24
+      },
+      "fitness": 0.996,
+      "id": 13,
+      "origin": "crossover+mutation",
+      "parents": [
+        8,
+        7
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 16
+      },
+      "fitness": 0.674,
+      "id": 14,
+      "origin": "crossover+mutation",
+      "parents": [
+        11,
+        11
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 16
+      },
+      "fitness": 0.804,
+      "id": 15,
+      "origin": "crossover+mutation",
+      "parents": [
+        14,
+        14
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 24
+      },
+      "fitness": 0.866,
+      "id": 16,
+      "origin": "crossover+mutation",
+      "parents": [
+        14,
+        13
+      ]
+    },
+    {
+      "age": 0,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 27
+      },
+      "fitness": 0.9359999999999999,
+      "id": 17,
+      "origin": "crossover+mutation",
+      "parents": [
+        10,
+        9
+      ]
+    }
+  ],
+  "method": "ga",
+  "seconds": 0.0018447080000001392,
+  "seed": 2,
+  "settings": {
+    "high": 31,
+    "low": 16,
+    "mutation": 0.25,
+    "offspring": 3,
+    "population_size": 6
+  },
+  "trials": [
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 22
+      },
+      "elapsed_seconds": 2.2083000001060782e-05,
+      "evaluation": 1,
+      "fitness": 0.746,
+      "generation": 0
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 29
+      },
+      "elapsed_seconds": 4.0458000000853644e-05,
+      "evaluation": 2,
+      "fitness": 0.726,
+      "generation": 0
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 20
+      },
+      "elapsed_seconds": 5.5582999999970184e-05,
+      "evaluation": 3,
+      "fitness": 0.714,
+      "generation": 0
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 19
+      },
+      "elapsed_seconds": 7.00830000006647e-05,
+      "evaluation": 4,
+      "fitness": 0.9359999999999999,
+      "generation": 0
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 28
+      },
+      "elapsed_seconds": 8.479100000080564e-05,
+      "evaluation": 5,
+      "fitness": 0.77,
+      "generation": 0
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 17
+      },
+      "elapsed_seconds": 0.00010487499999989325,
+      "evaluation": 6,
+      "fitness": 0.606,
+      "generation": 0
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 22
+      },
+      "elapsed_seconds": 0.000249957999999495,
+      "evaluation": 7,
+      "fitness": 0.866,
+      "generation": 1
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 22
+      },
+      "elapsed_seconds": 0.0003120410000008178,
+      "evaluation": 8,
+      "fitness": 0.996,
+      "generation": 1
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 19
+      },
+      "elapsed_seconds": 0.0003665829999999204,
+      "evaluation": 9,
+      "fitness": 0.6859999999999999,
+      "generation": 1
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 28
+      },
+      "elapsed_seconds": 0.0004962500000011971,
+      "evaluation": 10,
+      "fitness": 0.9,
+      "generation": 2
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 19
+      },
+      "elapsed_seconds": 0.0005374580000001572,
+      "evaluation": 11,
+      "fitness": 0.8059999999999999,
+      "generation": 2
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 17
+      },
+      "elapsed_seconds": 0.0006697500000001355,
+      "evaluation": 12,
+      "fitness": 0.726,
+      "generation": 2
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 17
+      },
+      "elapsed_seconds": 0.0008512080000002697,
+      "evaluation": 13,
+      "fitness": 0.856,
+      "generation": 3
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 24
+      },
+      "elapsed_seconds": 0.0010551660000004404,
+      "evaluation": 14,
+      "fitness": 0.996,
+      "generation": 3
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 16
+      },
+      "elapsed_seconds": 0.0011256660000000807,
+      "evaluation": 15,
+      "fitness": 0.674,
+      "generation": 3
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 16
+      },
+      "elapsed_seconds": 0.0012725410000005155,
+      "evaluation": 16,
+      "fitness": 0.804,
+      "generation": 4
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 24
+      },
+      "elapsed_seconds": 0.001663833000000281,
+      "evaluation": 17,
+      "fitness": 0.866,
+      "generation": 4
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 27
+      },
+      "elapsed_seconds": 0.0017559580000003905,
+      "evaluation": 18,
+      "fitness": 0.9359999999999999,
+      "generation": 4
+    }
+  ],
+  "winner": {
+    "activation": "tanh",
+    "batch_size": 24
+  },
+  "winner_fitness": 0.996,
+  "winner_id": 13
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Assignment 4 - AutoML: validation of GA and Bayesian search",
+    "estimated_height_points": 513.0
+  },
+  {
+    "title": "1. Genetic Algorithm: method, edge cases, and required plot",
+    "estimated_height_points": 581.1
+  },
+  {
+    "title": "2. Bayesian Optimization: method and complete seed-1 progress",
+    "estimated_height_points": 605.0
+  },
+  {
+    "title": "GA validation: genealogy and controlled selection-pressure changes",
+    "estimated_height_points": 573.2
+  },
+  {
+    "title": "BO validation: mixed-domain atlas, known optima, and edge cases",
+    "estimated_height_points": 611.5999999999999
+  },
+  {
+    "title": "Shared ML validation: convergence and negative controls",
+    "estimated_height_points": 599.0
+  },
+  {
+    "title": "Task-specific robustness: batch landscape, randomness, writers",
+    "estimated_height_points": 583.0
+  },
+  {
+    "title": "Repeated full-domain search: equal budgets and variability",
+    "estimated_height_points": 599.9
+  },
+  {
+    "title": "Frozen final evaluation: fresh combined-data models",
+    "estimated_height_points": 571.5
+  },
+  {
+    "title": "Reproduction, limitations, and the additional three months",
+    "estimated_height_points": 622.0
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "config": {
+    "abs_tolerance": 0.0005,
+    "hidden": 64,
+    "learning_rate": 0.05,
+    "max_epochs": 4000,
+    "min_epochs": 100,
+    "momentum": 0.9,
+    "plateau_windows": 5,
+    "relative_tolerance": 0.002,
+    "threads": 1,
+    "window": 25
+  },
+  "data_sha256": "d4637db1c512b1f6917508e6788de79e1f5f4c2048dd50ba8ea6d4630a3913c2",
+  "decision_hash": "485d543fb66f59f3ed978d19c5ed86bb0ed61f00f230bab6b3c8d67cd77a2098",
+  "evaluator_signature": "4fed295c04236db1bb6538a3f9f1fc49b488db2693f73a144745703414d34b69",
+  "final_seed": 101,
+  "protocol_code_sha256": {
+    "cli.py": "bcdc122032decd26a8987efaab90cb768445aebc1adab06b66cd66ab2a07f871",
+    "common.py": "48e5199582240d167f73fd325fadf09b9d506b8b3291852f4c3fb2cdf904b870",
+    "data.py": "51c3c5f9cf7b4c5c14adde7f65f3ed146a11b027930db38c14bfd0662b40f9c1",
+    "search.py": "215a46fd2240d109e75081105bd62f335e817ddde0b4f98ac519b65d140cec23",
+    "training.py": "7839a3dab32c39cf8f3d821907e8d61f23fde3a730fffd0f629699784543ed18"
+  },
+  "runtime": {
+    "numpy": "2.0.2",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "selections": {
+    "bo": {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 51
+      },
+      "epoch_rule": "same full-data passes as selected convergence run; fixed before test access",
+      "fixed_epochs": 117,
+      "validation_f1": 0.9646701209918159
+    },
+    "ga": {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 530
+      },
+      "epoch_rule": "same full-data passes as selected convergence run; fixed before test access",
+      "fixed_epochs": 429,
+      "validation_f1": 0.9626572607552777
+    }
+  },
+  "sources": {
+    "bo": {
+      "budget": 30,
+      "path": "runs/main/bo_seed1/result.json",
+      "search_seed": 1,
+      "sha256": "b851f13cb5a0280fa3f8ffc8e77b4a986350b410042adac27bc74d578d9e64b9"
+    },
+    "ga": {
+      "budget": 30,
+      "path": "runs/main/ga_seed1/result.json",
+      "search_seed": 1,
+      "sha256": "418207203fab230fe293ea5c3266f9466bca4bd970eecdde589993509f85574d"
+    }
+  },
+  "test_used_for_decisions": false,
+  "training_code_sha256": "7839a3dab32c39cf8f3d821907e8d61f23fde3a730fffd0f629699784543ed18",
+  "training_seed": 17
+}

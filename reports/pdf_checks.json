@@ -1,0 +1,129 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 2,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 3,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 4,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 5,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 6,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 7,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 8,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 9,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    },
+    {
+      "page": 10,
+      "size_points": [
+        612,
+        792
+      ],
+      "native_text_font_sizes": [
+        12.0
+      ],
+      "text_within_one_inch_margins": true,
+      "images_within_one_inch_margins": true
+    }
+  ],
+  "page_count": 10,
+  "automated_checks_passed": true,
+  "raster_plot_typography_source": "reports/figures/typography.json",
+  "visual_inspection": "All ten latest pages inspected; see reports/visual_review.json",
+  "pdf_sha256": "789ea267a7ce91c162ad085270173e6ee2e531a3a9905c295c07069c7ab056b9"
+}

@@ -1,0 +1,597 @@
+{
+  "budget": 30,
+  "complete": true,
+  "evaluator_identity": {
+    "code": "7839a3dab32c39cf8f3d821907e8d61f23fde3a730fffd0f629699784543ed18",
+    "config": {
+      "abs_tolerance": 0.0005,
+      "hidden": 64,
+      "learning_rate": 0.05,
+      "max_epochs": 4000,
+      "min_epochs": 100,
+      "momentum": 0.9,
+      "plateau_windows": 5,
+      "relative_tolerance": 0.002,
+      "threads": 1,
+      "window": 25
+    },
+    "data": "d4637db1c512b1f6917508e6788de79e1f5f4c2048dd50ba8ea6d4630a3913c2",
+    "runtime": {
+      "numpy": "2.0.2",
+      "scikit_learn": "1.6.1",
+      "scipy": "1.13.1"
+    },
+    "schema": 1,
+    "training_seed": 17
+  },
+  "evaluator_signature": "4fed295c04236db1bb6538a3f9f1fc49b488db2693f73a144745703414d34b69",
+  "exploratory": false,
+  "method": "random",
+  "objective_calls": [
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 108
+      },
+      "key": "b7f9bbc865d8b8dc995096baec18110f71c607915d44a995b35cc4a4142db65d",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 430
+      },
+      "key": "da1b377e741cdcbf13a356c5722ca57448fb1adc0b2b5cee807364ab777cfb3d",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 581
+      },
+      "key": "6bba37206eee043f8a84adf875adaddc47b6fbd89213f17ac54c60deef83bc1a",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 125
+      },
+      "key": "02fa33e16d89e048d6def7dbe98bdd7c7512c4682707b5f9715bab9e83e4aa40",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 831
+      },
+      "key": "a2472cff829a6e8b28a974daf8836b643ab645a469c75400be4c8127a063f823",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 969
+      },
+      "key": "1c225d44310c4e584d547c97671bca449b7bd7e9f9d13bca3e9604a23ad37f3b",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 899
+      },
+      "key": "5fe1e2bd6aa60510221943786f9d213b778aff4d1b1350579fce63be4b9cc602",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 277
+      },
+      "key": "ba5a203defe1c160e42b1a336ab9460b839196a50257605fc3ca76d417ef1a7d",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 576
+      },
+      "key": "753b12682ee5477757803af11e93ba9119f9971b59ecee8c09e61bc8fc58321b",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 451
+      },
+      "key": "bc72a7a9ccec7b507e6f0e57d2d305e64fd57aac6453518cf05729d6cd86d78d",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 323
+      },
+      "key": "07cd8ffc637b0cac51fd54a9620aa0c873ead08ef01095601853800f9b71665d",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 71
+      },
+      "key": "bbccb0fda75e18165db68371e800a4146ded165ca39aec67c9d9bca60b7e95c9",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 770
+      },
+      "key": "cee1e451f83e59fa25c4606f27e9d177088dfe19f6426c945c13c11f19159a9e",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 1012
+      },
+      "key": "f50be6c733920a3c1fe5b9fb5dd98dfc48ba81737c5971318d09da9dff7f9e74",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 204
+      },
+      "key": "99e28ed80f15237705e7f938ac6e65228678c776d35f869dec8e4e5998dc9874",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 746
+      },
+      "key": "707031120463f71461346220bdcf2d28d2d4b45833ead4cdd7913ab81e3c7145",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 351
+      },
+      "key": "f0b65a0738473d42016cf3a746997d5a781b2f214d65a2c156d2f30d1a9a9133",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 831
+      },
+      "key": "f07d6228ee2c4e312a22cd2c8e3b300af12e561275debca616816aeb4ef7d60a",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 677
+      },
+      "key": "a88d105a1d3249512c747bdc8873762051d7b2e6ae5741130e480f13e9036034",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 442
+      },
+      "key": "fe040b577483b8c53c59fed03d8897e3a6dc3eddc3dd377c6a7faf077cb49359",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 314
+      },
+      "key": "20db77ae48ef3c44e66dbb5d9e7cd2e08b8102e71d4223035d1ff3d5a035987f",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 853
+      },
+      "key": "b2b06be32c0b49d4ccb966505a9845bd384d991d203220408060415c6398331f",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 167
+      },
+      "key": "fcc61f8fe5a5c6276c0b3b2cd2ce9a85dc66daedb6e21943b6def2c9502a718f",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 617
+      },
+      "key": "c47a80fd0e1d163db1da5a48bc2f6b11cab8f0e9c55342e7311697b260795028",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 292
+      },
+      "key": "b04129810be173fd52a2837adb9fc3cfe298f8ad52a81d0a4d1d102cc803fb75",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 277
+      },
+      "key": "383b9272caabafb3947f7dcf16ddf327553d1c72e13f3f69ac7c6d57fc6c0d83",
+      "status": "converged"
+    },
+    {
+      "cached": true,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 690
+      },
+      "key": "3c23dfe1cec14ff730178a9f18b2e2c1b194f2cf1b39bf38ff0dea96dcb86626",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 700
+      },
+      "key": "2bcae214d717248920286d0b6afc6eaffb9783209d2b23897539a78fda6502a8",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 218
+      },
+      "key": "98b2ce2072602fd579393fd66fc8a49ef2caaac2bf3e6bfc7e8165725b9b4a25",
+      "status": "converged"
+    },
+    {
+      "cached": false,
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 467
+      },
+      "key": "56962953b312b79341e7262568db3675ccd1461502288df7348311e80bb36571",
+      "status": "converged"
+    }
+  ],
+  "run_identity": {
+    "allow_capped": false,
+    "budget": 30,
+    "evaluator_signature": "4fed295c04236db1bb6538a3f9f1fc49b488db2693f73a144745703414d34b69",
+    "initial_points": 6,
+    "method": "random",
+    "mutation": 0.25,
+    "offspring": 5,
+    "population": 10,
+    "search_code": "215a46fd2240d109e75081105bd62f335e817ddde0b4f98ac519b65d140cec23",
+    "search_seed": 2
+  },
+  "seconds": 746.180898334,
+  "seed": 2,
+  "settings": {
+    "high": 1024,
+    "low": 16
+  },
+  "trials": [
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 108
+      },
+      "elapsed_seconds": 8.030609583999999,
+      "evaluation": 1,
+      "fitness": 0.9630687315962346
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 430
+      },
+      "elapsed_seconds": 22.630739624999997,
+      "evaluation": 2,
+      "fitness": 0.9630158258453768
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 581
+      },
+      "elapsed_seconds": 42.124606334,
+      "evaluation": 3,
+      "fitness": 0.9556462357720719
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 125
+      },
+      "elapsed_seconds": 50.615299625,
+      "evaluation": 4,
+      "fitness": 0.9620677263292865
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 831
+      },
+      "elapsed_seconds": 71.620863334,
+      "evaluation": 5,
+      "fitness": 0.961525063854808
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 969
+      },
+      "elapsed_seconds": 135.01638599999998,
+      "evaluation": 6,
+      "fitness": 0.9618975019402228
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 899
+      },
+      "elapsed_seconds": 160.546760792,
+      "evaluation": 7,
+      "fitness": 0.9560672008823989
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 277
+      },
+      "elapsed_seconds": 193.507894,
+      "evaluation": 8,
+      "fitness": 0.9614451506803869
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 576
+      },
+      "elapsed_seconds": 212.730769042,
+      "evaluation": 9,
+      "fitness": 0.9555352025275695
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 451
+      },
+      "elapsed_seconds": 229.713881875,
+      "evaluation": 10,
+      "fitness": 0.9554347135895599
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 323
+      },
+      "elapsed_seconds": 263.636280417,
+      "evaluation": 11,
+      "fitness": 0.9620235530944086
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 71
+      },
+      "elapsed_seconds": 281.963837875,
+      "evaluation": 12,
+      "fitness": 0.9635448809238604
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 770
+      },
+      "elapsed_seconds": 305.971939834,
+      "evaluation": 13,
+      "fitness": 0.9555146688506605
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 1012
+      },
+      "elapsed_seconds": 328.0662565,
+      "evaluation": 14,
+      "fitness": 0.9622488435991654
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 204
+      },
+      "elapsed_seconds": 354.873236,
+      "evaluation": 15,
+      "fitness": 0.9625648875690199
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 746
+      },
+      "elapsed_seconds": 376.768341792,
+      "evaluation": 16,
+      "fitness": 0.9539415566953483
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 351
+      },
+      "elapsed_seconds": 412.94208758400003,
+      "evaluation": 17,
+      "fitness": 0.9620235530944086
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 831
+      },
+      "elapsed_seconds": 468.845321042,
+      "evaluation": 18,
+      "fitness": 0.9620492227331713
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 677
+      },
+      "elapsed_seconds": 486.623486042,
+      "evaluation": 19,
+      "fitness": 0.9609688309820541
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 442
+      },
+      "elapsed_seconds": 527.744598959,
+      "evaluation": 20,
+      "fitness": 0.9620235530944086
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 314
+      },
+      "elapsed_seconds": 559.415018584,
+      "evaluation": 21,
+      "fitness": 0.9614402138439919
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 853
+      },
+      "elapsed_seconds": 580.895630417,
+      "evaluation": 22,
+      "fitness": 0.9615616257768357
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 167
+      },
+      "elapsed_seconds": 590.062287959,
+      "evaluation": 23,
+      "fitness": 0.959845189245431
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 617
+      },
+      "elapsed_seconds": 638.804204209,
+      "evaluation": 24,
+      "fitness": 0.9614338768422088
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 292
+      },
+      "elapsed_seconds": 670.276855125,
+      "evaluation": 25,
+      "fitness": 0.9609179693136797
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 277
+      },
+      "elapsed_seconds": 683.20639725,
+      "evaluation": 26,
+      "fitness": 0.9561236375987257
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 690
+      },
+      "elapsed_seconds": 683.210841709,
+      "evaluation": 27,
+      "fitness": 0.9544217308058357
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 700
+      },
+      "elapsed_seconds": 702.3363145,
+      "evaluation": 28,
+      "fitness": 0.961496936615322
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 218
+      },
+      "elapsed_seconds": 729.918922,
+      "evaluation": 29,
+      "fitness": 0.9625648875690199
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 467
+      },
+      "elapsed_seconds": 746.1782977089999,
+      "evaluation": 30,
+      "fitness": 0.9549973319006753
+    }
+  ],
+  "winner": {
+    "activation": "sigmoid",
+    "batch_size": 71
+  },
+  "winner_fitness": 0.9635448809238604
+}

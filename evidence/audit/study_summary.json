@@ -1,0 +1,163 @@
+{
+  "aggregate": {
+    "bo": {
+      "maximum": 0.9646701209918159,
+      "mean": 0.9639743760615596,
+      "minimum": 0.9630805468129922,
+      "sample_sd": 0.0008130895186671628
+    },
+    "ga": {
+      "maximum": 0.9646347733119492,
+      "mean": 0.9634415944090384,
+      "minimum": 0.9626572607552777,
+      "sample_sd": 0.0010502403564245962
+    },
+    "random": {
+      "maximum": 0.9642744292951937,
+      "mean": 0.9636344985544861,
+      "minimum": 0.9630841854444043,
+      "sample_sd": 0.0006001613082119709
+    }
+  },
+  "final_selection_rule": "Use seed 1 for each method, declared before test access",
+  "records": [
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 530
+      },
+      "clean_validation_f1": 0.9625755178697499,
+      "duplicates": 26,
+      "epochs": 429,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9646701209918159,
+      "method": "ga",
+      "search_seed": 1,
+      "validation_f1": 0.9626572607552777
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 51
+      },
+      "clean_validation_f1": 0.9645806763685043,
+      "duplicates": 0,
+      "epochs": 117,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9646701209918159,
+      "method": "bo",
+      "search_seed": 1,
+      "validation_f1": 0.9646701209918159
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 102
+      },
+      "clean_validation_f1": 0.9629958862486763,
+      "duplicates": 0,
+      "epochs": 168,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9630841854444043,
+      "method": "random",
+      "search_seed": 1,
+      "validation_f1": 0.9630841854444043
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 75
+      },
+      "clean_validation_f1": 0.9629410785116231,
+      "duplicates": 24,
+      "epochs": 359,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9630805468129922,
+      "method": "ga",
+      "search_seed": 2,
+      "validation_f1": 0.9630327491598883
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 126
+      },
+      "clean_validation_f1": 0.9629886509622072,
+      "duplicates": 6,
+      "epochs": 187,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9630805468129922,
+      "method": "bo",
+      "search_seed": 2,
+      "validation_f1": 0.9630805468129922
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 71
+      },
+      "clean_validation_f1": 0.9634532102755952,
+      "duplicates": 0,
+      "epochs": 347,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9635448809238604,
+      "method": "random",
+      "search_seed": 2,
+      "validation_f1": 0.9635448809238604
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 360
+      },
+      "clean_validation_f1": 0.9645523395515558,
+      "duplicates": 14,
+      "epochs": 336,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9646347733119492,
+      "method": "ga",
+      "search_seed": 3,
+      "validation_f1": 0.9646347733119492
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 451
+      },
+      "clean_validation_f1": 0.9640873383420654,
+      "duplicates": 7,
+      "epochs": 396,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9641724603798707,
+      "method": "bo",
+      "search_seed": 3,
+      "validation_f1": 0.9641724603798707
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 55
+      },
+      "clean_validation_f1": 0.9641837839425452,
+      "duplicates": 0,
+      "epochs": 300,
+      "fallbacks": 0,
+      "ga_restarts": 0,
+      "historical_best": 0.9642744292951937,
+      "method": "random",
+      "search_seed": 3,
+      "validation_f1": 0.9642744292951937
+    }
+  ],
+  "timing_limitation": "Shared cache and concurrent runs preclude cold-start speed claims.",
+  "verified_runs": 9,
+  "verified_unique_objective_evaluations_per_run": 30
+}

@@ -1,0 +1,167 @@
+{
+  "purpose": "Parallel execution of predeclared random candidates; exact deterministic cache only.",
+  "records": [
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 607
+      },
+      "key": "3cafba502a40bf60100f3224ebbb271a6427e0a8516d66bd4318d0d22e060671",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 909
+      },
+      "key": "613aa0380a498a3ade8de27886df24be82e53a5ccf69a78c8d1fd4321bec5f0e",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 599
+      },
+      "key": "0da8a07240781c30d9877c441361dd9bc716d60022319c1fba318d0da3bf5eb5",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 55
+      },
+      "key": "831c53112bf78721ce58a5eefec06927fda5c91744b61bb48e22ade10af0745a",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 760
+      },
+      "key": "f12db1b26f6b024829f9f109e9a0d8802390f4fb72ac712e74c91193f35a0006",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 176
+      },
+      "key": "c7d0e7a2bab0de4f5d105e878df5124b548008e04937332795afed8032805b27",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 710
+      },
+      "key": "d9fab9095b0f1b82a22535955023647ae3cb991dd6ce8b01725c506c1fc080dc",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 130
+      },
+      "key": "e3f5a0be08f6a0e36558e19e38029bb525b452da53be6868c93e2bd2a09e0cd7",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 439
+      },
+      "key": "988e380b35541cfe8da02e33681c557a990995856c2d0c1689a79f08bce72d40",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 48
+      },
+      "key": "276615687dd0debbe6573c6114a7f34cc18dffb6ed14296e1964ca8a86d4587d",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 826
+      },
+      "key": "38bd0d45f303a889213432cc469adc4c211e6fd1947fc6c80226817fec625609",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 101
+      },
+      "key": "f6715b142297c112fbae1311f653ca8800a486025f48c3d1c4363d0c650b0abf",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 190
+      },
+      "key": "f6ac0f822cf528736a9d357dcd62f68e9456781b62f8256d8a93133ff7e7ccb6",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 536
+      },
+      "key": "cc6f9346ac20911a7160faf8ff9a3766d760e3237d0dfd9f3f7d74f7acd8f60b",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 197
+      },
+      "key": "286872019fb4aa282b0528e249c73a55cc4fe3be903079dc1f4489f11e86d990",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 754
+      },
+      "key": "939ca114d358429e529829a681252e1f98b90bf529ae494cc57ad7dfe5269764",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 281
+      },
+      "key": "ec5deb0fdeb48b11bea089e2ccceb260be89159437c1577a781bc9fa97ae13c4",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "tanh",
+        "batch_size": 409
+      },
+      "key": "c9605ad75ae0c63caa4f42debcd0194008aa0342f4e48b935b209fd4f809d120",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 110
+      },
+      "key": "e3398cd3b56a33625d58b0ebc00ff38e9d463bcb76b6ef390de3c8941be27af3",
+      "status": "converged"
+    },
+    {
+      "candidate": {
+        "activation": "sigmoid",
+        "batch_size": 886
+      },
+      "key": "ef699dbe84287e0f7bd56a2766e42a0db25e24d116abeaa7892acd9f794db0bf",
+      "status": "converged"
+    }
+  ],
+  "selection_rule_changed": false,
+  "test_accessed": false
+}

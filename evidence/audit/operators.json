@@ -1,0 +1,1809 @@
+{
+  "age_fitness_permutations": 120,
+  "hypothesis": "Survival must be independent of fitness; mutation and replacement pressure affect final-population regret.",
+  "interpretation": "Ablations diagnose the specified age-based GA on a known surface; they do not tune the fixed main-study settings or prove ML optimality.",
+  "oldest_removed_every_time": true,
+  "records": [
+    {
+      "duplicates": 834,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 1,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 723,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 2,
+      "selected_regret": 0.19599999999999995
+    },
+    {
+      "duplicates": 909,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 3,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 1053,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 9,
+      "seed": 4,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 764,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 5,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 752,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 6,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 962,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 9,
+      "seed": 7,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 839,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 8,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 1105,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 10,
+      "seed": 9,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 1045,
+      "historical_regret": 0.016000000000000014,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 8,
+      "seed": 10,
+      "selected_regret": 0.14600000000000002
+    },
+    {
+      "duplicates": 735,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 11,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 994,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 8,
+      "seed": 12,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 881,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 8,
+      "seed": 13,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 637,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 14,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 867,
+      "historical_regret": 0.016000000000000014,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 15,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 806,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 16,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 1062,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 10,
+      "seed": 17,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 748,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 18,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 929,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 19,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 860,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 20,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 852,
+      "historical_regret": 0.016000000000000014,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 8,
+      "seed": 21,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 1009,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 9,
+      "seed": 22,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 810,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 23,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 679,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 24,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 856,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 8,
+      "seed": 25,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 918,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 26,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 906,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 7,
+      "seed": 27,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 1469,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 13,
+      "seed": 28,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 880,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 8,
+      "seed": 29,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 742,
+      "historical_regret": 0.0,
+      "mutation": 0,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 6,
+      "seed": 30,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 257,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 1,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 280,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 2,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 183,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 3,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 241,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 4,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 267,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 5,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 150,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 6,
+      "selected_regret": 0.16600000000000004
+    },
+    {
+      "duplicates": 276,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 7,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 407,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 8,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 249,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 9,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 328,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 10,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 172,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 11,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 209,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 12,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 248,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 13,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 357,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 14,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 255,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 15,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 339,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 16,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 248,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 17,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 349,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 18,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 297,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 19,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 231,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 20,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 310,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 21,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 306,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 22,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 211,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 23,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 375,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 2,
+      "seed": 24,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 342,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 25,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 227,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 26,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 242,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 27,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 345,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 1,
+      "seed": 28,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 302,
+      "historical_regret": 0.0,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 29,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 242,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.05,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 30,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 62,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 1,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 46,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 2,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 94,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 3,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 79,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 4,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 42,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 5,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 56,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 6,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 49,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 7,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 69,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 8,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 88,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 9,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 52,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 10,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 55,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 11,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 54,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 12,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 45,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 13,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 61,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 14,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 71,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 15,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 33,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 16,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 32,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 17,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 55,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 18,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 59,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 19,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 52,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 20,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 69,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 21,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 58,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 22,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 92,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 23,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 54,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 24,
+      "selected_regret": 0.16600000000000004
+    },
+    {
+      "duplicates": 65,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 25,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 66,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 26,
+      "selected_regret": 0.16600000000000004
+    },
+    {
+      "duplicates": 59,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 27,
+      "selected_regret": 0.14600000000000002
+    },
+    {
+      "duplicates": 62,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 28,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 75,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 29,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 74,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 30,
+      "selected_regret": 0.16600000000000004
+    },
+    {
+      "duplicates": 16,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 1,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 19,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 2,
+      "selected_regret": 0.14600000000000002
+    },
+    {
+      "duplicates": 19,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 3,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 13,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 4,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 18,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 5,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 16,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 6,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 11,
+      "historical_regret": 0.03600000000000003,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 7,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 22,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 8,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 22,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 9,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 19,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 10,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 25,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 11,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 13,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 12,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 22,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 13,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 25,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 14,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 9,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 15,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 21,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 16,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 16,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 17,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 14,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 18,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 11,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 19,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 7,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 20,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 20,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 21,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 19,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 22,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 14,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 23,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 15,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 24,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 9,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 25,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 24,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 26,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 19,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 27,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 12,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 28,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 14,
+      "historical_regret": 0.0,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 29,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 6,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 1,
+      "offspring": 3,
+      "population": 6,
+      "restarts": 0,
+      "seed": 30,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 62,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 1,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 36,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 2,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 95,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 3,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 69,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 4,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 46,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 5,
+      "selected_regret": 0.14600000000000002
+    },
+    {
+      "duplicates": 30,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 6,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 55,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 7,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 31,
+      "historical_regret": 0.016000000000000014,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 8,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 100,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 9,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 81,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 10,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 55,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 11,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 66,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 12,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 51,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 13,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 63,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 14,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 71,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 15,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 56,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 16,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 40,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 17,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 34,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 18,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 40,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 19,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 50,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 20,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 70,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 21,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 63,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 22,
+      "selected_regret": 0.14400000000000002
+    },
+    {
+      "duplicates": 60,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 23,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 47,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 24,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 66,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 25,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 66,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 26,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 40,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 27,
+      "selected_regret": 0.09999999999999998
+    },
+    {
+      "duplicates": 64,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 28,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 64,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 29,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 78,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 6,
+      "population": 6,
+      "restarts": 0,
+      "seed": 30,
+      "selected_regret": 0.13
+    },
+    {
+      "duplicates": 55,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 1,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 35,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 2,
+      "selected_regret": 0.134
+    },
+    {
+      "duplicates": 59,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 3,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 54,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 4,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 41,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 5,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 20,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 6,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 61,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 7,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 31,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 8,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 72,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 9,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 57,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 10,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 45,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 11,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 40,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 12,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 41,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 13,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 50,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 14,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 82,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 15,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 41,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 16,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 30,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 17,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 34,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 18,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 35,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 19,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 27,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 20,
+      "selected_regret": 0.016000000000000014
+    },
+    {
+      "duplicates": 36,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 21,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 51,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 22,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 44,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 23,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 61,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 24,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 61,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 25,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 42,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 26,
+      "selected_regret": 0.06400000000000006
+    },
+    {
+      "duplicates": 68,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 27,
+      "selected_regret": 0.03600000000000003
+    },
+    {
+      "duplicates": 43,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 28,
+      "selected_regret": 0.0040000000000000036
+    },
+    {
+      "duplicates": 35,
+      "historical_regret": 0.0,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 29,
+      "selected_regret": 0.0
+    },
+    {
+      "duplicates": 37,
+      "historical_regret": 0.0040000000000000036,
+      "mutation": 0.25,
+      "offspring": 2,
+      "population": 10,
+      "restarts": 0,
+      "seed": 30,
+      "selected_regret": 0.0040000000000000036
+    }
+  ],
+  "test_accessed": false
+}

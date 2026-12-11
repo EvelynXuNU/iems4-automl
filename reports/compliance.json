@@ -1,0 +1,230 @@
+{
+  "approval_basis": "AGENTS.md: Publishing and submission are not authorized.",
+  "cache_note": "Shared training seed 17 and exact caches; 270 logical slots do not mean 270 independent fresh training runs.",
+  "canvas_submission": "Not performed; not authorized",
+  "completed_main_searches": 9,
+  "decision_hash": "485d543fb66f59f3ed978d19c5ed86bb0ed61f00f230bab6b3c8d67cd77a2098",
+  "disclosed_choices_and_limits": [
+    "momentum SGD and activation-specific initialization",
+    "global GA duplicate retirement; zero main diversity restarts",
+    "BO typed mixed parameters; zero main random duplicate fallbacks",
+    "operational convergence, not mathematical proof",
+    "equal logical objective budgets, not equal compute or cold-start timings",
+    "one primary split, three search seeds, one final-training seed",
+    "natural exact-image overlap; primary and match-excluded metrics disclosed",
+    "no claim of global optimality, superiority, or guaranteed grade"
+  ],
+  "exact_train_test_matches": 5,
+  "final_results": [
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 51
+      },
+      "epochs_match_frozen_rule": true,
+      "method": "bo",
+      "source_selection_matches_manifest": true,
+      "test_macro_f1_independently_recomputed": 0.9673658119085605,
+      "training_curve_endpoint_matches_saved_weights": true
+    },
+    {
+      "candidate": {
+        "activation": "relu",
+        "batch_size": 530
+      },
+      "epochs_match_frozen_rule": true,
+      "method": "ga",
+      "source_selection_matches_manifest": true,
+      "test_macro_f1_independently_recomputed": 0.9673313392723918,
+      "training_curve_endpoint_matches_saved_weights": true
+    }
+  ],
+  "logical_evaluation_slots": 270,
+  "no_prohibited_shortcut_found_in_reviewed_code_and_artifacts": true,
+  "regression_tests_passed": 21,
+  "remaining_action": "Authorize public repository publication, verify public access, then update the review-copy notice in the PDF.",
+  "report": {
+    "pages": 10,
+    "path": "output/pdf/assignment4_report.pdf",
+    "sha256": "789ea267a7ce91c162ad085270173e6ee2e531a3a9905c295c07069c7ab056b9",
+    "visual_qa_passed": true
+  },
+  "repository": {
+    "name": "iems4-automl",
+    "status": "Name accepted by the user. Local package only; publication awaits authorization.",
+    "url": "https://github.com/EvelynXuNU/iems4-automl",
+    "username": "EvelynXuNU",
+    "verified_public": false
+  },
+  "requirements": [
+    {
+      "report_pages": [
+        1,
+        6,
+        7
+      ],
+      "requirement": "Digits only, 10 classes, fixed 80/20 split, mini-batch SGD, macro-F1",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "requirement": "Full inclusive integer batch space 16..1024 and all three activations",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        2,
+        4
+      ],
+      "requirement": "Custom GA: roulette, one-point crossover, age-based survival",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        2,
+        8,
+        9
+      ],
+      "requirement": "Select GA best in the last generation",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        2
+      ],
+      "requirement": "GA population mean and maximum by generation",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        3,
+        5,
+        6
+      ],
+      "requirement": "Required BayesianOptimization package and converged validation objective",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        3
+      ],
+      "requirement": "BO progress output and final hyperparameters",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        9
+      ],
+      "requirement": "Fresh combined-data retraining and test macro-F1 for both methods",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        9
+      ],
+      "requirement": "Final training macro-F1 versus every epoch for both methods",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "requirement": "Task-specific edge cases for each part",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "requirement": "Quantitative algorithm validation beyond basic unit tests",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        4,
+        5
+      ],
+      "requirement": "Separate original non-standard plot for each part",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "requirement": "Validation execution directions with purpose and interpretation",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        8,
+        9
+      ],
+      "requirement": "GA/BO hyperparameter comparison and pros/cons",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        10
+      ],
+      "requirement": "Three additional months of experiments",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        1
+      ],
+      "requirement": "GitHub username and accepted repository name",
+      "status": "complete"
+    },
+    {
+      "report_pages": [
+        1
+      ],
+      "requirement": "Verified public source repository link",
+      "status": "pending authorization"
+    },
+    {
+      "report_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "requirement": "At most 10 Letter pages, 12-point type, one-inch margins, rendered QA",
+      "status": "complete"
+    }
+  ],
+  "source_package": "output/iems4-automl-source.zip",
+  "spec": {
+    "pages_reviewed": 3,
+    "path": "mlds_assignment4.pdf",
+    "sha256": "f2e0ea65e44b1317cf5317e705582aaab57c71fcb00184cf6a33ab255930238d"
+  },
+  "status": "Local scientific work and report complete; public repository pending",
+  "test_digits": 1049,
+  "unique_candidates_across_main_searches": 248
+}
