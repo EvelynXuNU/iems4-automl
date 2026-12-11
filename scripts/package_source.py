@@ -43,7 +43,7 @@ def main():
     for directory in allowed:
         files.extend(p for p in (ROOT/directory).rglob('*') if p.is_file() and
                      '__pycache__' not in p.parts and p.suffix not in ['.pyc','.tmp'])
-    files.extend(ROOT/f for f in ['README.md','pyproject.toml','requirements-lock.txt','.gitignore'])
+    files.extend(ROOT/f for f in ['README.md','pyproject.toml','requirements-lock.txt','.gitignore','.gitattributes'])
     files.append(ROOT/'output/pdf/assignment4_report.pdf')
     hashes={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(files)}
     output=ROOT/'output/iems4-automl-source.zip'
