@@ -123,8 +123,8 @@
   ],
   "page_count": 10,
   "automated_checks_passed": true,
+  "pdf_sha256": "fc12a6964d706a80821156fcf0e9abf531cfd92e3c35279a3413e08939d0dcf4",
+  "footer_and_references_removed": true,
   "raster_plot_typography_source": "reports/figures/typography.json",
-  "visual_inspection": "Published-link page inspected; pages 2-10 pixel-identical to previously inspected renders",
-  "pdf_sha256": "c9a81df75051a4448930e6a0c4f82a0fd01780a1929b9cc37e731e244ea0263b",
-  "public_source_hyperlink_verified": true
+  "visual_inspection": "All ten latest rendered pages inspected; see reports/visual_review.json"
 }

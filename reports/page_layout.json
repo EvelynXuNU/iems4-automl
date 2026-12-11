@@ -1,42 +1,42 @@
 [
   {
-    "title": "Assignment 4 - AutoML: validation of GA and Bayesian search",
-    "estimated_height_points": 498.5
+    "title": "Assignment 4 - Tuning batch size and activation with GA and BO",
+    "estimated_height_points": 484.0
   },
   {
-    "title": "1. Genetic Algorithm: method, edge cases, and required plot",
-    "estimated_height_points": 581.1
+    "title": "1. Genetic Algorithm: method and results",
+    "estimated_height_points": 552.1
   },
   {
-    "title": "2. Bayesian Optimization: method and complete seed-1 progress",
+    "title": "2. Bayesian Optimization: method and seed-1 progress",
     "estimated_height_points": 605.0
   },
   {
-    "title": "GA validation: genealogy and controlled selection-pressure changes",
-    "estimated_height_points": 573.2
+    "title": "GA validation: inheritance, aging, and mutation",
+    "estimated_height_points": 616.7
   },
   {
-    "title": "BO validation: mixed-domain atlas, known optima, and edge cases",
-    "estimated_height_points": 611.5999999999999
+    "title": "BO validation: search coverage and known optima",
+    "estimated_height_points": 597.0999999999999
   },
   {
-    "title": "Shared ML validation: convergence and negative controls",
-    "estimated_height_points": 599.0
+    "title": "Checking the shared model: stopping, fitting, and leakage",
+    "estimated_height_points": 584.5
   },
   {
-    "title": "Task-specific robustness: batch landscape, randomness, writers",
-    "estimated_height_points": 583.0
+    "title": "Sensitivity to batch size, training seed, and writer split",
+    "estimated_height_points": 568.5
   },
   {
-    "title": "Repeated full-domain search: equal budgets and variability",
-    "estimated_height_points": 599.9
+    "title": "Comparing GA, BO, and random search across seeds",
+    "estimated_height_points": 614.4
   },
   {
-    "title": "Frozen final evaluation: fresh combined-data models",
+    "title": "Final retraining and held-out test results",
     "estimated_height_points": 571.5
   },
   {
-    "title": "Reproduction, limitations, and the additional three months",
-    "estimated_height_points": 622.0
+    "title": "Running the experiments and what I would do next",
+    "estimated_height_points": 629.5
   }
 ]

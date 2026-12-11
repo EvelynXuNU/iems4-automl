@@ -46,7 +46,7 @@
   "report": {
     "pages": 10,
     "path": "output/pdf/assignment4_report.pdf",
-    "sha256": "c9a81df75051a4448930e6a0c4f82a0fd01780a1929b9cc37e731e244ea0263b",
+    "sha256": "fc12a6964d706a80821156fcf0e9abf531cfd92e3c35279a3413e08939d0dcf4",
     "visual_qa_passed": true
   },
   "repository": {

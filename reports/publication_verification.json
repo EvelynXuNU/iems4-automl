@@ -7,8 +7,9 @@
   "initial_published_source_commit": "af4bba0a07f3faecc6d05f761ba9fa8bba2ece2b",
   "private": false,
   "report_path": "reports/assignment4_report.pdf",
-  "report_sha256": "c9a81df75051a4448930e6a0c4f82a0fd01780a1929b9cc37e731e244ea0263b",
+  "report_sha256": "fc12a6964d706a80821156fcf0e9abf531cfd92e3c35279a3413e08939d0dcf4",
   "repository": "https://github.com/EvelynXuNU/iems4-automl",
   "verification_date": "2026-12-12",
-  "visibility": "public"
+  "visibility": "public",
+  "report_revision": "Natural prose; footer and references removed; frozen scientific results unchanged"
 }

@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "c9a81df75051a4448930e6a0c4f82a0fd01780a1929b9cc37e731e244ea0263b",
+  "pdf_sha256": "fc12a6964d706a80821156fcf0e9abf531cfd92e3c35279a3413e08939d0dcf4",
   "inspected_pages": [
     1,
     2,
@@ -15,29 +15,7 @@
   "all_pages_legible_unclipped": true,
   "latest_render_checked": true,
   "plots_and_legends_checked": true,
-  "earlier_pages_rechecked_by_pixel_identity_after_page10_direction_update": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "page10_latest_render_visually_inspected": true,
-  "report_status": "Final report; verified public source link included",
-  "changed_page1_visually_inspected": true,
-  "unchanged_pages_rechecked_by_pixel_identity": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-  ]
+  "render_path": "tmp/pdfs/revised-01.png through revised-10.png",
+  "report_status": "Revised prose; no footer, page numbers, citation markers, or references section; required public repository link retained",
+  "frozen_protocol_or_results_changed": false
 }
