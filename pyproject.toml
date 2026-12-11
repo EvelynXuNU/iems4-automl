@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iems4-automl"
+version = "0.1.0"
+description = "Reproducible GA and Bayesian hyperparameter optimization for digit FEMNIST"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.26,<3", "scikit-learn>=1.5,<2", "threadpoolctl>=3.1",
+  "bayesian-optimization==3.1.0", "matplotlib>=3.9,<4"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+report = ["reportlab>=4,<5", "pdfplumber>=0.11,<1", "pypdf>=5,<7"]
+
+[project.scripts]
+iems4 = "automl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["automl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,17 @@
+{
+  "purpose": "Equal-budget full-domain search stability; declared before held-out test access",
+  "budget_per_method_per_seed": 30,
+  "methods": ["ga", "bo", "random"],
+  "search_seeds": [1, 2, 3],
+  "training_seed": 17,
+  "ga_population": 10,
+  "ga_offspring": 5,
+  "ga_mutation_per_gene": 0.25,
+  "bo_initial_points": 6,
+  "final_selection_search_seed": 1,
+  "final_training_seed": 101,
+  "final_duration_rule": "same number of full-data epochs as the selected convergence run",
+  "selected_candidate_audit": "double selected training duration; flag absolute validation macro-F1 change above 0.01",
+  "test_use": "one evaluation per method after decisions are frozen; no post-test tuning",
+  "post_freeze_test_diagnostic": "Report exact train/test image matches and F1 excluding matches; do not change training, stopping, or selection"
+}

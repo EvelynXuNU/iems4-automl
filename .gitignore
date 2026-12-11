@@ -1,0 +1,12 @@
+.venv/
+.venv-sgd/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+Assignment3-data/
+mlds_assignment4.pdf
+data/
+runs/
+output/
+tmp/

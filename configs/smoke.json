@@ -1,0 +1,7 @@
+{
+  "hidden": 16,
+  "max_epochs": 4,
+  "min_epochs": 4,
+  "window": 2,
+  "plateau_windows": 1
+}
